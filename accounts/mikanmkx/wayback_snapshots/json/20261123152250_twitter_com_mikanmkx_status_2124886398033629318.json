@@ -1,0 +1,339 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2124762015684337872",
+    "created_at": "2026-11-23T15:22:50.000Z",
+    "display_text_range": [
+      16,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T16:22:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124886398033629318"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1708349360994762752",
+          "start": 0,
+          "username": "adrianabelarde"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124886398033629318",
+    "in_reply_to_user_id": "1708349360994762752",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124762015684337872",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@adrianabelarde can you release a full list of available icons?"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 16917,
+        "height": 1080,
+        "media_key": "13_2124761667787751424",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124761667787751424/img/5TaAAhIDGWHzaaif.jpg",
+        "public_metrics": {
+          "view_count": 12448
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124761667787751424/vid/avc1/480x270/fy0C_uzbwjEZnZmG.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124761667787751424/vid/avc1/1280x720/3oSB3PgfNqvZWvcl.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124761667787751424/vid/avc1/640x360/OC0xQPz_FN3PvwsI.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124761667787751424/vid/avc1/1920x1080/HzBR9RnmmReLYTCR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124761667787751424/pl/DK1lctgg-sqH6Ncy.m3u8?v=cfc"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2124762015684337872",
+        "created_at": "2026-11-23T15:22:50.000Z",
+        "display_text_range": [
+          16,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T16:22:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124886398033629318"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1708349360994762752",
+              "start": 0,
+              "username": "adrianabelarde"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124886398033629318",
+        "in_reply_to_user_id": "1708349360994762752",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124762015684337872",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@adrianabelarde can you release a full list of available icons?"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124761667787751424"
+          ]
+        },
+        "author_id": "1708349360994762752",
+        "conversation_id": "2124762015684337872",
+        "created_at": "2026-11-23T07:08:35.000Z",
+        "display_text_range": [
+          0,
+          251
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T08:08:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124762015684337872"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "6,010 animated icons with spatial audio that move and sound like the things they show. One payment, no subscription.",
+              "display_url": "jiggicons.com",
+              "end": 251,
+              "expanded_url": "https://jiggicons.com",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2124762033514254337/EJwluA1N?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2124762033514254337/EJwluA1N?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 228,
+              "status": 200,
+              "title": "Jiggicons",
+              "unwound_url": "https://jiggicons.com",
+              "url": "https://t.co/Zp854yPhLs"
+            },
+            {
+              "display_url": "pic.x.com/5xJuzKNisG",
+              "end": 275,
+              "expanded_url": "https://x.com/adrianabelarde/status/2124762015684337872/video/1",
+              "media_key": "13_2124761667787751424",
+              "start": 252,
+              "url": "https://t.co/5xJuzKNisG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124762015684337872",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2124761667787751424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 614,
+          "impression_count": 33492,
+          "like_count": 623,
+          "quote_count": 13,
+          "reply_count": 69,
+          "retweet_count": 30
+        },
+        "reply_settings": "everyone",
+        "text": "introducing jiggicons 🔔\n\n6,010 animated icons with spatial audio\n\nevery icon moves and sounds like the thing it shows, and the sound travels between your speakers as it moves\n\n80 are free on npm\nthe full set is $49 until dec 7\n\nhttps://t.co/Zp854yPhLs https://t.co/5xJuzKNisG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2124886398033629318",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1534,
+          "following_count": 1074,
+          "like_count": 9073,
+          "listed_count": 1,
+          "media_count": 416,
+          "tweet_count": 2176
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-01T05:13:34.000Z",
+        "description": "keeby no. 1 top paid app in macos app store\n\nhttps://t.co/yQJAFjw4Wz $1.3k+ mrr\nhttps://t.co/yAyf3xd8O3 $371 mrr\nhttps://t.co/XO6zdWmsST $8.03K+\n\nshipaton winner 2026",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tryanim8.com",
+                "end": 68,
+                "expanded_url": "http://tryanim8.com",
+                "start": 45,
+                "url": "https://t.co/yQJAFjw4Wz"
+              },
+              {
+                "display_url": "tryclucky.com",
+                "end": 103,
+                "expanded_url": "http://tryclucky.com",
+                "start": 80,
+                "url": "https://t.co/yAyf3xd8O3"
+              },
+              {
+                "display_url": "getkeeby.com",
+                "end": 136,
+                "expanded_url": "http://getkeeby.com",
+                "start": 113,
+                "url": "https://t.co/XO6zdWmsST"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "getkeeby.com",
+                "end": 23,
+                "expanded_url": "https://getkeeby.com",
+                "start": 0,
+                "url": "https://t.co/Jj1j5UFCIN"
+              }
+            ]
+          }
+        },
+        "id": "1708349360994762752",
+        "is_identity_verified": true,
+        "location": "Philippines",
+        "most_recent_tweet_id": "2124884225577079148",
+        "name": "adrian (adi)",
+        "pinned_tweet_id": "2124762015684337872",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1708349360994762752/1776238533",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999810654719651840/5-oAjO02_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5349,
+          "following_count": 1449,
+          "like_count": 13283,
+          "listed_count": 26,
+          "media_count": 870,
+          "tweet_count": 4158
+        },
+        "url": "https://t.co/Jj1j5UFCIN",
+        "username": "adrianabelarde",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

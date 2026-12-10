@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2127590295663739000",
+    "created_at": "2026-12-01T02:27:09.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T03:27:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127590295663739000"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "744504930333949953",
+          "start": 3,
+          "username": "rinqianxin"
+        },
+        {
+          "end": 23,
+          "id": "1679203069668757504",
+          "start": 16,
+          "username": "FanXN_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127590295663739000",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127236776859492625",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @rinqianxin: @FanXN_ 原话是这样说的哈：\n\n赵博   01:24:19…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2127590295663739000",
+        "created_at": "2026-12-01T02:27:09.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T03:27:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127590295663739000"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "744504930333949953",
+              "start": 3,
+              "username": "rinqianxin"
+            },
+            {
+              "end": 23,
+              "id": "1679203069668757504",
+              "start": 16,
+              "username": "FanXN_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127590295663739000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127236776859492625",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @rinqianxin: @FanXN_ 原话是这样说的哈：\n\n赵博   01:24:19…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "744504930333949953",
+        "conversation_id": "2126971397088149509",
+        "created_at": "2026-11-30T03:02:24.000Z",
+        "display_text_range": [
+          8,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T04:02:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127236776859492625"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1679203069668757504",
+              "start": 0,
+              "username": "FanXN_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127236776859492625",
+        "in_reply_to_user_id": "1679203069668757504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "原话是这样说的哈：\n\n赵博   01:24:19\n刚刚前面裴博士讲到一个减张缝合。减张缝合我们以前整形科不叫减张缝合，我们叫分层缝、皮下缝、真皮缝、真皮内缝（？）做这个业务一直在做，但是以前一直不收费，从今年开始可以收费了，叫减张缝合，按切口缝，脸上3公分，躯干5公分。三公分多少钱呢？三公分是一个缺口的话。简单缝合每个切口2518，5公分，躯干超过5公分加1公分700块钱，这是上海市的标准。那如果说按照这个标准跟你说，我是每个切口给你连起来的话，按照四个切口收费就一万多块钱。按照5公分以上，1公分加700块钱，你们自己算，要多少钱？我把我们从头一开始做手术，一次一次我这个费用是可以公开的。\n\n赵博   01:25:46\n这上面是收费标准，每样手术的内容给你加起来，实打实的说手纯光手术费81684块钱。如果说我好心一点，我把每个切口，把四个切口都不算，都算一个切口，都算一个切口，不乘四。这样算下来47211。那现在是要收多少，可能你们都知道，就是两万多块，27000。\n\n赵博   01:26:27\n所以我也不好，我这个手续费什么是我也是体现我的劳动价值。\n\n赵博   01:26:40\n但是话话得说说说归说。但是其实我是特别能够理解我们每一个跨性别的孩子的不容易。因为你们不但承受了这种内心的这种煎熬，同时也在内心来讲的话，对未来的生活也有是不确定的。所以说我现在做手术，包括从2020年，就是说对你们这个手术的更多的投入以后开始。从那时候到现在，整个医疗费用基本上维持在6万块钱3000。因为手术在住院，你做20天，你是个全麻手术，你中间用抗菌素要用七天，对不对？中间要用各种药，换药要换4到5次，每次又要有很多的材料等等。所以说我能够省的我尽量替你们省。\n\n赵博   01:27:47\n但是我特别不想听到一句话，是因为便宜来到我这里，觉得这句话我听的是特别难受是吧？就是我的便宜不是说不是我的廉价。但是我更多的考虑的理由不认为。因为何教授给我讲过一句话，就是要治病救人，使人幸福。所以我也一直是把何教授给我的，把他自己的牢牢的放在心里。好，谢谢。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 2652,
+          "like_count": 73,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126971397088149509",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FanXN_ 原话是这样说的哈：\n\n赵博   01:24:19"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2127590295663739000",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1587,
+          "following_count": 1098,
+          "like_count": 9351,
+          "listed_count": 1,
+          "media_count": 433,
+          "tweet_count": 2254
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-06-19T12:19:42.000Z",
+        "description": "She/Her/什么都不会/汉语/Chinese/English/打心怪/关注会被审核",
+        "id": "744504930333949953",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127288209331954139",
+        "name": "凛浅心",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/744504930333949953/1723961396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1585946659300642816/JsBoXCGh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 567,
+          "following_count": 487,
+          "like_count": 7458,
+          "listed_count": 0,
+          "media_count": 104,
+          "tweet_count": 5202
+        },
+        "url": "",
+        "username": "rinqianxin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-12T18:56:36.000Z",
+        "description": "MTX→MTF→MTX（？） ‖ 持证含糖 ‖ INFP-T ‖ HRT:2023/10/24 ‖ 2004/12/2 ‖ 坐标上海 ‖ 已有对象 ‖ 祝你生活愉快",
+        "id": "1679203069668757504",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2127317090545901704",
+        "name": "鸢尾咲月🍥",
+        "pinned_tweet_id": "2110025070852845592",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1679203069668757504/1690553604",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950931462351704064/0Ws4A7LU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 540,
+          "following_count": 161,
+          "like_count": 115,
+          "listed_count": 2,
+          "media_count": 257,
+          "tweet_count": 535
+        },
+        "url": "",
+        "username": "FanXN_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

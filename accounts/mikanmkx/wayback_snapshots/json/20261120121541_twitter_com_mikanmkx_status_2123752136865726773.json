@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2123752136865726773",
+    "created_at": "2026-11-20T12:15:41.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T13:15:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123752136865726773"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Layla_KCEX/sta…",
+          "end": 72,
+          "expanded_url": "https://twitter.com/Layla_KCEX/status/2123304838163505368",
+          "start": 49,
+          "url": "https://t.co/UrQUPMYzFO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123752136865726773",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123304838163505368",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我之前给某几家frontier lab做外包数据标注，搞了一年觉得脑子要被榨干了，但给的确实多（ https://t.co/UrQUPMYzFO"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2123752136865726773",
+        "created_at": "2026-11-20T12:15:41.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T13:15:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123752136865726773"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Layla_KCEX/sta…",
+              "end": 72,
+              "expanded_url": "https://twitter.com/Layla_KCEX/status/2123304838163505368",
+              "start": 49,
+              "url": "https://t.co/UrQUPMYzFO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123752136865726773",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123304838163505368",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我之前给某几家frontier lab做外包数据标注，搞了一年觉得脑子要被榨干了，但给的确实多（ https://t.co/UrQUPMYzFO"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033549131797733376",
+        "conversation_id": "2123304838163505368",
+        "created_at": "2026-11-19T06:38:17.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T07:38:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123304838163505368"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123304838163505368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 359,
+          "impression_count": 226986,
+          "like_count": 1226,
+          "quote_count": 8,
+          "reply_count": 46,
+          "retweet_count": 48
+        },
+        "reply_settings": "everyone",
+        "text": "御三家的模型不停进步的原因\n\n背后雇佣了成千上万名拥有博士学位的各行业人类专家（RLHF/RLAIF标注大军），每天在以极其高昂的价格手写高质量的推理过程；人家的工程师每天在人工设计各种复杂的验证环境、编译器沙盒和奖励函数；人家在花重金买断全世界各大出版商、代码库和学术机构的存量原生数据。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2123752136865726773",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1518,
+          "following_count": 1077,
+          "like_count": 8883,
+          "listed_count": 1,
+          "media_count": 413,
+          "tweet_count": 2138
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2008740325024571392/XY7whLKk_bigger.jpg",
+          "description": "KCEX",
+          "url": "https://twitter.com/KCEX_Official",
+          "user_id": [
+            "1693907743265157120"
+          ]
+        },
+        "created_at": "2026-03-16T14:26:02.000Z",
+        "description": "持续关注美股、crypto、AI、商业领域\n偶尔分享认知思考\n交流群https://t.co/uP9poCiBZO\nAI小店：https://t.co/G1HMejnIOv",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+6eFGz4GoM2wwN…",
+                "end": 57,
+                "expanded_url": "https://t.me/+6eFGz4GoM2wwNzJh",
+                "start": 34,
+                "url": "https://t.co/uP9poCiBZO"
+              },
+              {
+                "display_url": "ninihub.store",
+                "end": 86,
+                "expanded_url": "http://ninihub.store",
+                "start": 63,
+                "url": "https://t.co/G1HMejnIOv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/nini.onchain",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/nini.onchain",
+                "start": 0,
+                "url": "https://t.co/8nWRHsGEY6"
+              }
+            ]
+          }
+        },
+        "id": "2033549131797733376",
+        "is_identity_verified": false,
+        "location": "TG：@Layla_KCEX",
+        "most_recent_tweet_id": "2123743004662038648",
+        "name": "nini",
+        "pinned_tweet_id": "2098013769729560625",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033549131797733376/1774090328",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2035875407359262720/qVUpg1XW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29403,
+          "following_count": 1564,
+          "like_count": 32702,
+          "listed_count": 131,
+          "media_count": 545,
+          "tweet_count": 10611
+        },
+        "url": "https://t.co/8nWRHsGEY6",
+        "username": "Layla_KCEX",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

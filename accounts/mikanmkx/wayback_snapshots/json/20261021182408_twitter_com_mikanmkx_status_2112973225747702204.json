@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2112973225747702204",
+    "created_at": "2026-10-21T18:24:08.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T19:24:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112973225747702204"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1629863521696579584",
+          "start": 3,
+          "username": "yakouu1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112973225747702204",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 75
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112453731984064918",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yakouu1: 想象一下，我是你的跨女同女友。\n每天下班回家，第一件事就是抱抱，再用脑袋蹭蹭你的手心。\n吃完晚饭，我会软乎乎地窝进你怀里，然后赖着不肯起来。\n睡觉的时候，我背对着你，一点一点往你怀里挪，直到后背紧紧贴住你。再偷偷牵起你的手，放在刚好能填满你掌心的小胸上…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2112973225747702204",
+        "created_at": "2026-10-21T18:24:08.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T19:24:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112973225747702204"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1629863521696579584",
+              "start": 3,
+              "username": "yakouu1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112973225747702204",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 75
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112453731984064918",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yakouu1: 想象一下，我是你的跨女同女友。\n每天下班回家，第一件事就是抱抱，再用脑袋蹭蹭你的手心。\n吃完晚饭，我会软乎乎地窝进你怀里，然后赖着不肯起来。\n睡觉的时候，我背对着你，一点一点往你怀里挪，直到后背紧紧贴住你。再偷偷牵起你的手，放在刚好能填满你掌心的小胸上…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1629863521696579584",
+        "conversation_id": "2112453731984064918",
+        "created_at": "2026-10-20T07:59:51.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T08:59:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112453731984064918"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112453731984064918",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 167,
+          "impression_count": 31859,
+          "like_count": 923,
+          "quote_count": 16,
+          "reply_count": 35,
+          "retweet_count": 75
+        },
+        "reply_settings": "everyone",
+        "text": "想象一下，我是你的跨女同女友。\n每天下班回家，第一件事就是抱抱，再用脑袋蹭蹭你的手心。\n吃完晚饭，我会软乎乎地窝进你怀里，然后赖着不肯起来。\n睡觉的时候，我背对着你，一点一点往你怀里挪，直到后背紧紧贴住你。再偷偷牵起你的手，放在刚好能填满你掌心的小胸上，在你的体温和心跳声里慢慢睡着"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2112973225747702204",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1461,
+          "following_count": 1063,
+          "like_count": 8312,
+          "listed_count": 1,
+          "media_count": 376,
+          "tweet_count": 2008
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-26T15:18:47.000Z",
+        "description": "MTF丨INFP-T丨🍥:2026.2.22丨lesbian\nbedroom guitarist丨现居杭州\n甘いものが大好物。\nもし出会いければ、それはきっと、静かな雪の日のなかで。",
+        "id": "1629863521696579584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112930580337934537",
+        "name": "ひばり",
+        "pinned_tweet_id": "2108180935246237775",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1629863521696579584/1790070738",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102335106920923136/Mz-QDDdW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65,
+          "following_count": 45,
+          "like_count": 617,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 139
+        },
+        "url": "",
+        "username": "yakouu1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

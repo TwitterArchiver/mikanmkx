@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2129257133028106375",
+    "created_at": "2026-12-05T16:50:34.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T17:50:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129257133028106375"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/anzoryo/status…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/anzoryo/status/2128926143709368397",
+          "start": 15,
+          "url": "https://t.co/Y80BwfOlQz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129257133028106375",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128926143709368397",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "别浪费时间，因为我刚浪费了🤡 https://t.co/Y80BwfOlQz"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2129257133028106375",
+        "created_at": "2026-12-05T16:50:34.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T17:50:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129257133028106375"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/anzoryo/status…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/anzoryo/status/2128926143709368397",
+              "start": 15,
+              "url": "https://t.co/Y80BwfOlQz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129257133028106375",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128926143709368397",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "别浪费时间，因为我刚浪费了🤡 https://t.co/Y80BwfOlQz"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1442773410904477697",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Design",
+              "id": "847872720331079681",
+              "name": "Design"
+            }
+          }
+        ],
+        "conversation_id": "2128926143709368397",
+        "created_at": "2026-12-04T18:55:20.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T19:55:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128926143709368397"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/status/21289…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/i/status/2128907172826288167",
+              "start": 28,
+              "url": "https://t.co/mfR5c1ogUQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128926143709368397",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 186,
+          "impression_count": 131705,
+          "like_count": 2243,
+          "quote_count": 10,
+          "reply_count": 175,
+          "retweet_count": 21
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128907172826288167",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "just tried it\nabsolute slop https://t.co/mfR5c1ogUQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2129257133028106375",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1620,
+          "following_count": 1092,
+          "like_count": 9560,
+          "listed_count": 1,
+          "media_count": 442,
+          "tweet_count": 2307
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-28T08:49:28.000Z",
+        "description": "independent multidisciplinary designer\nprev @cosmos, @ignite, @zetachain, @sanctumso, @provableHQ, @aleoHQ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 44,
+                "username": "cosmos"
+              },
+              {
+                "end": 60,
+                "start": 53,
+                "username": "ignite"
+              },
+              {
+                "end": 72,
+                "start": 62,
+                "username": "zetachain"
+              },
+              {
+                "end": 84,
+                "start": 74,
+                "username": "sanctumso"
+              },
+              {
+                "end": 97,
+                "start": 86,
+                "username": "provableHQ"
+              },
+              {
+                "end": 106,
+                "start": 99,
+                "username": "aleoHQ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "anzy.io",
+                "end": 23,
+                "expanded_url": "http://anzy.io",
+                "start": 0,
+                "url": "https://t.co/sJGBLSrBYk"
+              }
+            ]
+          }
+        },
+        "id": "1442773410904477697",
+        "is_identity_verified": false,
+        "location": "EU / Let's chat →",
+        "most_recent_tweet_id": "2129219942893731860",
+        "name": "Anzor",
+        "pinned_tweet_id": "1880246380188316060",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1442773410904477697/1793808613",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062164116203020288/89I9jSME_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3331,
+          "following_count": 378,
+          "like_count": 53922,
+          "listed_count": 70,
+          "media_count": 245,
+          "tweet_count": 2666
+        },
+        "url": "https://t.co/sJGBLSrBYk",
+        "username": "anzoryo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

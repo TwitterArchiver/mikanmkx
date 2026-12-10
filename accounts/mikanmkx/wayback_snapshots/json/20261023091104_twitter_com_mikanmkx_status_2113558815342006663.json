@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113558729128075264"
+      ]
+    },
+    "author_id": "1988674513517834244",
+    "conversation_id": "2113558815342006663",
+    "created_at": "2026-10-23T09:11:04.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T10:11:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113558815342006663"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/AywoS3c3B0",
+          "end": 51,
+          "expanded_url": "https://x.com/mikanmkx/status/2113558815342006663/photo/1",
+          "media_key": "3_2113558729128075264",
+          "start": 28,
+          "url": "https://t.co/AywoS3c3B0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113558815342006663",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113558729128075264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "怎么用了ai还能这么菜的，不会让mythos扫一下吗🤔 https://t.co/AywoS3c3B0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 742,
+        "media_key": "3_2113558729128075264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTed02a4AADB95.jpg",
+        "width": 1720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113558729128075264"
+          ]
+        },
+        "author_id": "1988674513517834244",
+        "conversation_id": "2113558815342006663",
+        "created_at": "2026-10-23T09:11:04.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T10:11:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113558815342006663"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AywoS3c3B0",
+              "end": 51,
+              "expanded_url": "https://x.com/mikanmkx/status/2113558815342006663/photo/1",
+              "media_key": "3_2113558729128075264",
+              "start": 28,
+              "url": "https://t.co/AywoS3c3B0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113558815342006663",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113558729128075264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "怎么用了ai还能这么菜的，不会让mythos扫一下吗🤔 https://t.co/AywoS3c3B0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2113558815342006663",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1462,
+          "following_count": 1064,
+          "like_count": 8344,
+          "listed_count": 1,
+          "media_count": 378,
+          "tweet_count": 2015
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2114475723813781679",
+    "created_at": "2026-10-25T22:24:23.000Z",
+    "display_text_range": [
+      13,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T23:24:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114483235057217775"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1108558633099382785",
+          "start": 0,
+          "username": "Etsukkoca0o"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114483235057217775",
+    "in_reply_to_user_id": "1108558633099382785",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114475723813781679",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Etsukkoca0o 感觉跟eastern sierra挺像的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1152,
+        "media_key": "3_2114475719699091456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVggds7aUAAcxL3.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2114475719703322624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVggds8a4AA7wp6.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2114475719741054976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVggdtFaoAAoRrW.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114475719694925824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVggds6awAAM7Xy.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2114475723813781679",
+        "created_at": "2026-10-25T22:24:23.000Z",
+        "display_text_range": [
+          13,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T23:24:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114483235057217775"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1108558633099382785",
+              "start": 0,
+              "username": "Etsukkoca0o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114483235057217775",
+        "in_reply_to_user_id": "1108558633099382785",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114475723813781679",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Etsukkoca0o 感觉跟eastern sierra挺像的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114475719699091456",
+            "3_2114475719703322624",
+            "3_2114475719741054976",
+            "3_2114475719694925824"
+          ]
+        },
+        "author_id": "1108558633099382785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to travel as airlines, travel agencies, hotels",
+              "id": "1557697439489880065",
+              "name": "Travel & Transportation Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Travel",
+              "id": "839159814991167489",
+              "name": "Travel"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "id": "1277995430236680192",
+              "name": "Outdoors"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "id": "1277995430236680192",
+              "name": "Outdoors"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Adventure travel",
+              "id": "849076092111536128",
+              "name": "Adventure travel"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Hiking",
+              "id": "1047106825076670464",
+              "name": "Hiking"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Hiking",
+              "id": "1047106825076670464",
+              "name": "Hiking"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Travel",
+              "id": "839159814991167489",
+              "name": "Travel"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "This entity includes all conversations about travel and vacation.",
+              "id": "839161975712067584",
+              "name": "Travel Actions"
+            }
+          }
+        ],
+        "conversation_id": "2114475723813781679",
+        "created_at": "2026-10-25T21:54:32.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T22:54:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114475723813781679"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hAQYAr0FSS",
+              "end": 49,
+              "expanded_url": "https://x.com/Etsukkoca0o/status/2114475723813781679/photo/1",
+              "media_key": "3_2114475719699091456",
+              "start": 26,
+              "url": "https://t.co/hAQYAr0FSS"
+            },
+            {
+              "display_url": "pic.x.com/hAQYAr0FSS",
+              "end": 49,
+              "expanded_url": "https://x.com/Etsukkoca0o/status/2114475723813781679/photo/1",
+              "media_key": "3_2114475719703322624",
+              "start": 26,
+              "url": "https://t.co/hAQYAr0FSS"
+            },
+            {
+              "display_url": "pic.x.com/hAQYAr0FSS",
+              "end": 49,
+              "expanded_url": "https://x.com/Etsukkoca0o/status/2114475723813781679/photo/1",
+              "media_key": "3_2114475719741054976",
+              "start": 26,
+              "url": "https://t.co/hAQYAr0FSS"
+            },
+            {
+              "display_url": "pic.x.com/hAQYAr0FSS",
+              "end": 49,
+              "expanded_url": "https://x.com/Etsukkoca0o/status/2114475723813781679/photo/1",
+              "media_key": "3_2114475719694925824",
+              "start": 26,
+              "url": "https://t.co/hAQYAr0FSS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114475723813781679",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2114475719699091456"
+          },
+          {
+            "media_key": "3_2114475719703322624"
+          },
+          {
+            "media_key": "3_2114475719741054976"
+          },
+          {
+            "media_key": "3_2114475719694925824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 40,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Hiking in Rocky Mountains https://t.co/hAQYAr0FSS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2114483235057217775",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1467,
+          "following_count": 1073,
+          "like_count": 8437,
+          "listed_count": 1,
+          "media_count": 380,
+          "tweet_count": 2024
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-03-21T02:39:08.000Z",
+        "description": "MtF/MtX🍥/rock music/vocaloid/anime/football/aviation/motorsport\nChannel: https://t.co/KINVAWUnKI\nThe Last Emo Girl on Earth",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+fEayTxZUY8dhM…",
+                "end": 96,
+                "expanded_url": "https://t.me/+fEayTxZUY8dhMmNl",
+                "start": 73,
+                "url": "https://t.co/KINVAWUnKI"
+              }
+            ]
+          }
+        },
+        "id": "1108558633099382785",
+        "is_identity_verified": false,
+        "location": "United States of America",
+        "most_recent_tweet_id": "2114476544475455710",
+        "name": "Etsukko🏳️‍⚧️",
+        "pinned_tweet_id": "2109286606234660923",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1108558633099382785/1791205991",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109462870010494976/DnjFIgdk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 320,
+          "following_count": 413,
+          "like_count": 1768,
+          "listed_count": 0,
+          "media_count": 435,
+          "tweet_count": 982
+        },
+        "url": "",
+        "username": "Etsukkoca0o",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

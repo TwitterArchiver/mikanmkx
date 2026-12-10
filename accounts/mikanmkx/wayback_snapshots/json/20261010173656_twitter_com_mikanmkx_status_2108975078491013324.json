@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2108970686345883996",
+    "created_at": "2026-10-10T17:36:56.000Z",
+    "display_text_range": [
+      11,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T18:36:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108975078491013324"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1883420330531958784",
+          "start": 0,
+          "username": "CKaedeOno"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108975078491013324",
+    "in_reply_to_user_id": "1883420330531958784",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108974732997747092",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CKaedeOno 因为我台式机是9950x3d，但今天正好不能用所以只能本地跑，有点慢（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2108970686345883996",
+        "created_at": "2026-10-10T17:36:56.000Z",
+        "display_text_range": [
+          11,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T18:36:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108975078491013324"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1883420330531958784",
+              "start": 0,
+              "username": "CKaedeOno"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108975078491013324",
+        "in_reply_to_user_id": "1883420330531958784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108974732997747092",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CKaedeOno 因为我台式机是9950x3d，但今天正好不能用所以只能本地跑，有点慢（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1883420330531958784",
+        "conversation_id": "2108970686345883996",
+        "created_at": "2026-10-10T17:35:33.000Z",
+        "display_text_range": [
+          10,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T18:35:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108974732997747092"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1988674513517834244",
+              "start": 0,
+              "username": "mikanmkx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108974732997747092",
+        "in_reply_to_user_id": "1883420330531958784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108974562188873868",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mikanmkx 这颗u什么使用场景不够用了?"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2108975078491013324",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2070499116673831421",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1392,
+          "following_count": 1036,
+          "like_count": 7982,
+          "listed_count": 2,
+          "media_count": 366,
+          "tweet_count": 1931
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-26T07:43:17.000Z",
+        "description": "=W⩊⩌.= | 小馋猫🍥 | 手绘 | 轻度病娇 | 游戏人生 | 158cm BMI19.5+ 经常在线\n纯爱 百合 菜到去世 CL ATRI 魔裁\nhttps://t.co/1T3MiQsqcB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/Chris_Qianjiang",
+                "end": 100,
+                "expanded_url": "http://telegram.me/Chris_Qianjiang",
+                "start": 77,
+                "url": "https://t.co/1T3MiQsqcB"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "minecraft.wiki",
+                "end": 23,
+                "expanded_url": "https://minecraft.wiki/",
+                "start": 0,
+                "url": "https://t.co/gKNnGYj5bo"
+              }
+            ]
+          }
+        },
+        "id": "1883420330531958784",
+        "is_identity_verified": false,
+        "location": "Saitama",
+        "most_recent_tweet_id": "2108974732997747092",
+        "name": "江江(かえで おの)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883420330531958784/1791639109",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085220458727882752/oLJlQDYn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 125,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 17
+        },
+        "url": "https://t.co/gKNnGYj5bo",
+        "username": "CKaedeOno",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

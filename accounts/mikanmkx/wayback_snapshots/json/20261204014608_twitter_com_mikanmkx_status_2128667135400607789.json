@@ -1,0 +1,349 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "card_uri": "https://t.co/phVyR7Wc0f",
+    "conversation_id": "2128667135400607789",
+    "created_at": "2026-12-04T01:46:08.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T02:46:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128667135400607789"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1982449259774656512",
+          "start": 3,
+          "username": "nyasatsuki"
+        }
+      ],
+      "urls": [
+        {
+          "description": "Are hormone level estimates useful?",
+          "display_url": "mahiro.uk/writing/are-ho…",
+          "end": 39,
+          "expanded_url": "https://mahiro.uk/writing/are-hormone-level-estimates-useful",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2128547471446122496/mv9i5z8i?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2128547471446122496/mv9i5z8i?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 16,
+          "status": 200,
+          "title": "Are hormone level estimates useful?",
+          "unwound_url": "https://mahiro.uk/writing/are-hormone-level-estimates-useful",
+          "url": "https://t.co/phVyR7Wc0f"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128667135400607789",
+    "lang": "zxx",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128547428701978879",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nyasatsuki: https://t.co/phVyR7Wc0f"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "card_uri": "https://t.co/phVyR7Wc0f",
+        "conversation_id": "2128667135400607789",
+        "created_at": "2026-12-04T01:46:08.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T02:46:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128667135400607789"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1982449259774656512",
+              "start": 3,
+              "username": "nyasatsuki"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Are hormone level estimates useful?",
+              "display_url": "mahiro.uk/writing/are-ho…",
+              "end": 39,
+              "expanded_url": "https://mahiro.uk/writing/are-hormone-level-estimates-useful",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2128547471446122496/mv9i5z8i?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2128547471446122496/mv9i5z8i?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 16,
+              "status": 200,
+              "title": "Are hormone level estimates useful?",
+              "unwound_url": "https://mahiro.uk/writing/are-hormone-level-estimates-useful",
+              "url": "https://t.co/phVyR7Wc0f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128667135400607789",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128547428701978879",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nyasatsuki: https://t.co/phVyR7Wc0f"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1982449259774656512",
+        "card_uri": "https://t.co/phVyR7Wc0f",
+        "conversation_id": "2128547428701978879",
+        "created_at": "2026-12-03T17:50:28.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T18:50:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128547428701978879"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Are hormone level estimates useful?",
+              "display_url": "mahiro.uk/writing/are-ho…",
+              "end": 23,
+              "expanded_url": "https://mahiro.uk/writing/are-hormone-level-estimates-useful",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2128547471446122496/mv9i5z8i?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2128547471446122496/mv9i5z8i?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Are hormone level estimates useful?",
+              "unwound_url": "https://mahiro.uk/writing/are-hormone-level-estimates-useful",
+              "url": "https://t.co/phVyR7Wc0f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128547428701978879",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 282,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/phVyR7Wc0f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2128667135400607789",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1613,
+          "following_count": 1094,
+          "like_count": 9481,
+          "listed_count": 1,
+          "media_count": 439,
+          "tweet_count": 2291
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-26T14:08:58.000Z",
+        "description": "Oyama 项目组创始人\nDeveloper of https://t.co/1uBCw8R9Gq, https://t.co/SXAc2xVKvt\n最爱的叶叶(超可爱姐姐喵～)💞@NanoCatfish\n妹妹: @StarryNocts @fukui_p26 @tangeorange",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 102,
+                "start": 90,
+                "username": "NanoCatfish"
+              },
+              {
+                "end": 119,
+                "start": 107,
+                "username": "StarryNocts"
+              },
+              {
+                "end": 130,
+                "start": 120,
+                "username": "fukui_p26"
+              },
+              {
+                "end": 143,
+                "start": 131,
+                "username": "tangeorange"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "hrt.mahiro.uk",
+                "end": 49,
+                "expanded_url": "https://hrt.mahiro.uk",
+                "start": 26,
+                "url": "https://t.co/1uBCw8R9Gq"
+              },
+              {
+                "display_url": "journal.mahiro.uk",
+                "end": 74,
+                "expanded_url": "https://journal.mahiro.uk",
+                "start": 51,
+                "url": "https://t.co/SXAc2xVKvt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mahiro.uk",
+                "end": 23,
+                "expanded_url": "http://mahiro.uk",
+                "start": 0,
+                "url": "https://t.co/73mmUlos6v"
+              }
+            ]
+          }
+        },
+        "id": "1982449259774656512",
+        "is_identity_verified": false,
+        "location": "参宿四",
+        "most_recent_tweet_id": "2128662548623110475",
+        "name": "Smirnova 🍥",
+        "pinned_tweet_id": "2128199154912608473",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1982449259774656512/1794813047",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128465442444660738/zpPf8YE0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8739,
+          "following_count": 3101,
+          "like_count": 17573,
+          "listed_count": 20,
+          "media_count": 2841,
+          "tweet_count": 11385
+        },
+        "url": "https://t.co/73mmUlos6v",
+        "username": "nyasatsuki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

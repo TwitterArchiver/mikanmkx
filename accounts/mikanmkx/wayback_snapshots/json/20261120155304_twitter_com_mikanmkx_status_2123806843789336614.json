@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2123806843789336614",
+    "created_at": "2026-11-20T15:53:04.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T16:53:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123806843789336614"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/HarryStoltz1/s…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/HarryStoltz1/status/2123775783189827655",
+          "start": 7,
+          "url": "https://t.co/pSyHuwDQeL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123806843789336614",
+    "lang": "qst",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123775783189827655",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "？？？？？？ https://t.co/pSyHuwDQeL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 364,
+        "media_key": "3_2123775737370910720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXkqx-iWIAA-1Ej.png",
+        "width": 1226
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2123806843789336614",
+        "created_at": "2026-11-20T15:53:04.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T16:53:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123806843789336614"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/HarryStoltz1/s…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/HarryStoltz1/status/2123775783189827655",
+              "start": 7,
+              "url": "https://t.co/pSyHuwDQeL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123806843789336614",
+        "lang": "qst",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123775783189827655",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "？？？？？？ https://t.co/pSyHuwDQeL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123775737370910720"
+          ]
+        },
+        "author_id": "727955767567884289",
+        "conversation_id": "2123775783189827655",
+        "created_at": "2026-11-20T13:49:39.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T14:49:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123775783189827655"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 28,
+              "id": "1824947668763992064",
+              "start": 17,
+              "username": "__alpoge__"
+            },
+            {
+              "end": 44,
+              "id": "1943306828697550848",
+              "start": 35,
+              "username": "claudeai"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "alpo.ge/remark.pdf",
+              "end": 115,
+              "expanded_url": "https://alpo.ge/remark.pdf",
+              "start": 92,
+              "status": 200,
+              "unwound_url": "https://alpo.ge/remark.pdf",
+              "url": "https://t.co/AAsOjvR6c2"
+            },
+            {
+              "display_url": "pic.x.com/Ao7OHZwsNI",
+              "end": 139,
+              "expanded_url": "https://x.com/HarryStoltz1/status/2123775783189827655/photo/1",
+              "media_key": "3_2123775737370910720",
+              "start": 116,
+              "url": "https://t.co/Ao7OHZwsNI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123775783189827655",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2123775737370910720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 664,
+          "impression_count": 219818,
+          "like_count": 3491,
+          "quote_count": 322,
+          "reply_count": 88,
+          "retweet_count": 459
+        },
+        "reply_settings": "everyone",
+        "text": "Well, looks like @__alpoge__ &amp; @claudeai are claiming a proof of the Riemann Hypothesis\nhttps://t.co/AAsOjvR6c2 https://t.co/Ao7OHZwsNI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2123806843789336614",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1518,
+          "following_count": 1076,
+          "like_count": 8895,
+          "listed_count": 1,
+          "media_count": 413,
+          "tweet_count": 2140
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-05-04T20:19:14.000Z",
+        "description": "Math @NYU_Courant.  Taught my course on spaceflight @UCRiverside.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 5,
+                "username": "NYU_Courant"
+              },
+              {
+                "end": 64,
+                "start": 52,
+                "username": "UCRiverside"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "harrystoltz.com",
+                "end": 23,
+                "expanded_url": "http://harrystoltz.com",
+                "start": 0,
+                "url": "https://t.co/jMV13iMplU"
+              }
+            ]
+          }
+        },
+        "id": "727955767567884289",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2123805397538496661",
+        "name": "Harry Stoltz",
+        "pinned_tweet_id": "1497362382351265794",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/727955767567884289/1738954709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1944987483114205184/r9w6QR9I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3446,
+          "following_count": 306,
+          "like_count": 41194,
+          "listed_count": 59,
+          "media_count": 1776,
+          "tweet_count": 10466
+        },
+        "url": "https://t.co/jMV13iMplU",
+        "username": "HarryStoltz1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

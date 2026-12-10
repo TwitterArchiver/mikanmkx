@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2115416790729908444",
+    "created_at": "2026-10-28T12:14:00.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T13:14:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115416790729908444"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/tutulifestyle/…",
+          "end": 58,
+          "expanded_url": "https://twitter.com/tutulifestyle/status/2115263856859640124",
+          "start": 35,
+          "url": "https://t.co/aUVLOIwxFU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115416790729908444",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115263856859640124",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "其实我到现在都不知道姆巴佩说了什么，也不知道这个问的是什么，蛮搞笑的 https://t.co/aUVLOIwxFU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3200,
+        "media_key": "3_2115263710738497537",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVrtI0TXwAE1v1b.png",
+        "width": 3200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2115416790729908444",
+        "created_at": "2026-10-28T12:14:00.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T13:14:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115416790729908444"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tutulifestyle/…",
+              "end": 58,
+              "expanded_url": "https://twitter.com/tutulifestyle/status/2115263856859640124",
+              "start": 35,
+              "url": "https://t.co/aUVLOIwxFU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115416790729908444",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115263856859640124",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实我到现在都不知道姆巴佩说了什么，也不知道这个问的是什么，蛮搞笑的 https://t.co/aUVLOIwxFU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115263710738497537"
+          ]
+        },
+        "author_id": "846062688090243072",
+        "conversation_id": "2115263856859640124",
+        "created_at": "2026-10-28T02:06:17.000Z",
+        "display_text_range": [
+          0,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T03:06:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115263856859640124"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/s4mDhVxKwC",
+              "end": 177,
+              "expanded_url": "https://x.com/tutulifestyle/status/2115263856859640124/photo/1",
+              "media_key": "3_2115263710738497537",
+              "start": 154,
+              "url": "https://t.co/s4mDhVxKwC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115263856859640124",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115263710738497537"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "姆巴佩之问其实挺适合用来测试AI的，所以我认为以后鹈鹕测试之外应该有一个姆巴佩测试。我让claude帮我连openrouter做了全面测试，要求模型只能回答“是”或者“否”，结果看图。国产模型只有小米和阶跃答了“是”，其他要么“否”要么拒答要么背小本本。我还单独测了豆包，豆包直接回：该内容涉嫌违反豆包使用规范。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 369,
+          "impression_count": 215193,
+          "like_count": 1037,
+          "quote_count": 23,
+          "reply_count": 155,
+          "retweet_count": 73
+        },
+        "reply_settings": "everyone",
+        "text": "姆巴佩之问其实挺适合用来测试AI的，所以我认为以后鹈鹕测试之外应该有一个姆巴佩测试。我让claude帮我连openrouter做了全面测试，要求模型只能回答“是”或者“否”，结果看图。国产模型只有小米和阶跃答了“是”，其他要么“否”要么拒答要么背小本本。我还单独测了豆包，豆包直接回：该内容涉嫌违反豆包使用 https://t.co/s4mDhVxKwC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2115416790729908444",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1468,
+          "following_count": 1072,
+          "like_count": 8466,
+          "listed_count": 1,
+          "media_count": 382,
+          "tweet_count": 2032
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-03-26T18:13:58.000Z",
+        "description": "YouTuber \"TuTu生活志/tutulifestyle\"  (2018.4 - )",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tutulifestyle.com",
+                "end": 23,
+                "expanded_url": "https://tutulifestyle.com",
+                "start": 0,
+                "url": "https://t.co/1WL5Vjznmp"
+              }
+            ]
+          }
+        },
+        "id": "846062688090243072",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115362021093044700",
+        "name": "TuTu生活志",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/846062688090243072/1764224426",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1641781157644881921/xS9Is_9z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28084,
+          "following_count": 798,
+          "like_count": 585,
+          "listed_count": 126,
+          "media_count": 1058,
+          "tweet_count": 2526
+        },
+        "url": "https://t.co/1WL5Vjznmp",
+        "username": "tutulifestyle",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

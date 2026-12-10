@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2108112514332659791",
+    "created_at": "2026-10-11T06:37:42.000Z",
+    "display_text_range": [
+      11,
+      163
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T07:37:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109171565372031324"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "4784639461",
+          "start": 0,
+          "username": "zoom_will"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109171565372031324",
+    "in_reply_to_user_id": "4784639461",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109159012822618623",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zoom_will I didn't use any specific prompt and just ask ai to analyze the firmware and we go from there. I do have cyber verification program and daybreak though."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2108112514332659791",
+        "created_at": "2026-10-11T06:37:42.000Z",
+        "display_text_range": [
+          11,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T07:37:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109171565372031324"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "4784639461",
+              "start": 0,
+              "username": "zoom_will"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109171565372031324",
+        "in_reply_to_user_id": "4784639461",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109159012822618623",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zoom_will I didn't use any specific prompt and just ask ai to analyze the firmware and we go from there. I do have cyber verification program and daybreak though."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "4784639461",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "Insta360",
+              "id": "10048384132",
+              "name": "Insta360"
+            }
+          }
+        ],
+        "conversation_id": "2108112514332659791",
+        "created_at": "2026-10-11T05:47:49.000Z",
+        "display_text_range": [
+          10,
+          207
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T06:47:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109159012822618623"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1988674513517834244",
+              "start": 0,
+              "username": "mikanmkx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109159012822618623",
+        "in_reply_to_user_id": "1988674513517834244",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108112514332659791",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mikanmkx Amazing results bro! I've remember i was tried to do that whole month and nothing helped.\n\nDo you will share prompts how you do that? I want to crack Insta360 X6 firmware and increase stock bitrate"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2109171565372031324",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2070499116673831421",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1395,
+          "following_count": 1037,
+          "like_count": 7986,
+          "listed_count": 2,
+          "media_count": 366,
+          "tweet_count": 1932
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-01-19T16:34:07.000Z",
+        "description": "AI enjoyer from Earth 🌌🌌🌌",
+        "id": "4784639461",
+        "is_identity_verified": false,
+        "location": "Earth 🌍",
+        "most_recent_tweet_id": "2109159012822618623",
+        "name": "Will {AI}",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4784639461/1584559420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1752758028602839041/MLVw3v8L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 413,
+          "like_count": 5389,
+          "listed_count": 2,
+          "media_count": 355,
+          "tweet_count": 2227
+        },
+        "url": "",
+        "username": "zoom_will",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

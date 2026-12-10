@@ -1,0 +1,602 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026820777",
+          "name": "Android"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Mobile",
+          "id": "848985956778561538",
+          "name": "Mobile"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026820777",
+          "name": "Android"
+        }
+      }
+    ],
+    "conversation_id": "2115701317037649926",
+    "created_at": "2026-10-29T07:04:36.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T08:04:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115701317037649926"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/MishaalRahman/…",
+          "end": 62,
+          "expanded_url": "https://twitter.com/MishaalRahman/status/2115498319359397902",
+          "start": 39,
+          "url": "https://t.co/cbb9qyJhjI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115701317037649926",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115498319359397902",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "要不要给featherline也加一个mcp，这样可以接入系统语音助理（（（ https://t.co/cbb9qyJhjI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3000,
+        "media_key": "3_2115498270462271488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVvCd_XbYAAa1vo.jpg",
+        "width": 4000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2115498276569096193",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVvCeWHaIAEYB3K.jpg",
+        "width": 4000
+      },
+      {
+        "duration_ms": 15485,
+        "height": 1080,
+        "media_key": "13_2115498290636783616",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115498290636783616/img/iCd2mPen9eROirbV.jpg",
+        "public_metrics": {
+          "view_count": 4608
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115498290636783616/vid/avc1/1280x720/yBe2oLTHjClFRZol.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115498290636783616/pl/IqTHpgp3uRV8OiYZ.m3u8?v=96f"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115498290636783616/vid/avc1/1920x1080/7Wx_7m4aUqce9ovC.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115498290636783616/vid/avc1/640x360/TBlr9KtlBGgkTD0Z.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115498290636783616/vid/avc1/480x270/2UjZalHGGNQZm5Ph.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          }
+        ],
+        "conversation_id": "2115701317037649926",
+        "created_at": "2026-10-29T07:04:36.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T08:04:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115701317037649926"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/MishaalRahman/…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/MishaalRahman/status/2115498319359397902",
+              "start": 39,
+              "url": "https://t.co/cbb9qyJhjI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115701317037649926",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115498319359397902",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "要不要给featherline也加一个mcp，这样可以接入系统语音助理（（（ https://t.co/cbb9qyJhjI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115498270462271488",
+            "3_2115498276569096193",
+            "13_2115498290636783616"
+          ]
+        },
+        "author_id": "808392751628873736",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          }
+        ],
+        "conversation_id": "2115498319359397902",
+        "created_at": "2026-10-28T17:37:58.000Z",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T18:37:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115498319359397902"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 125,
+              "id": "1806359170830172162",
+              "start": 115,
+              "username": "GeminiApp"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FARaS5NuAC",
+              "end": 300,
+              "expanded_url": "https://x.com/MishaalRahman/status/2115498319359397902/video/1",
+              "media_key": "3_2115498270462271488",
+              "start": 277,
+              "url": "https://t.co/FARaS5NuAC"
+            },
+            {
+              "display_url": "pic.x.com/FARaS5NuAC",
+              "end": 300,
+              "expanded_url": "https://x.com/MishaalRahman/status/2115498319359397902/video/1",
+              "media_key": "3_2115498276569096193",
+              "start": 277,
+              "url": "https://t.co/FARaS5NuAC"
+            },
+            {
+              "display_url": "pic.x.com/FARaS5NuAC",
+              "end": 300,
+              "expanded_url": "https://x.com/MishaalRahman/status/2115498319359397902/video/1",
+              "media_key": "13_2115498290636783616",
+              "start": 277,
+              "url": "https://t.co/FARaS5NuAC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115498319359397902",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2115498270462271488"
+          },
+          {
+            "media_key": "3_2115498276569096193"
+          },
+          {
+            "media_key": "13_2115498290636783616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 373,
+                "start": 356,
+                "tag": "AndroidDevSummit"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 125,
+                "id": "1806359170830172162",
+                "start": 115,
+                "username": "GeminiApp"
+              }
+            ]
+          },
+          "text": "✨ This is huge 👀: We're launching Android MCP, powered by the AppFunctions API!\n\nThis lets your app integrate with @GeminiApp on Android so your users can ask questions that pull info from your app or take actions in it.\n\nTo support this, we're also launching a preview of the Connected Apps Platform.\n\nThis is the announcement I'm most excited about from #AndroidDevSummit!"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 342,
+          "impression_count": 42406,
+          "like_count": 948,
+          "quote_count": 29,
+          "reply_count": 39,
+          "retweet_count": 90
+        },
+        "reply_settings": "everyone",
+        "text": "✨ This is huge 👀: We're launching Android MCP, powered by the AppFunctions API!\n\nThis lets your app integrate with @GeminiApp on Android so your users can ask questions that pull info from your app or take actions in it.\n\nTo support this, we're also launching a preview of the https://t.co/FARaS5NuAC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2115701317037649926",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1469,
+          "following_count": 1071,
+          "like_count": 8470,
+          "listed_count": 1,
+          "media_count": 382,
+          "tweet_count": 2036
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-12-12T19:27:06.000Z",
+        "description": "Community engagement for Android @ Google",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/MishaalRahman",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/MishaalRahman",
+                "start": 0,
+                "url": "https://t.co/1I4ZpxTjoe"
+              }
+            ]
+          }
+        },
+        "id": "808392751628873736",
+        "is_identity_verified": true,
+        "location": "United States",
+        "most_recent_tweet_id": "2115561775416688708",
+        "name": "Mishaal Rahman",
+        "pinned_tweet_id": "2027448668459245744",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/808392751628873736/1772220962",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1963298357138362368/KBdMosmi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 73323,
+          "following_count": 565,
+          "like_count": 16928,
+          "listed_count": 498,
+          "media_count": 6176,
+          "tweet_count": 29215
+        },
+        "url": "https://t.co/1I4ZpxTjoe",
+        "username": "MishaalRahman",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

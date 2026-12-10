@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2124794493774004320",
+    "created_at": "2026-11-24T03:30:01.000Z",
+    "display_text_range": [
+      24,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T04:30:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125069401062093109"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1675529366334480386",
+          "start": 0,
+          "username": "bigfufu1145"
+        },
+        {
+          "end": 23,
+          "id": "1325260195769933824",
+          "start": 13,
+          "username": "PlaHarRit"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125069401062093109",
+    "in_reply_to_user_id": "1675529366334480386",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125068966586626204",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bigfufu1145 @PlaHarRit 测了下气密性感觉翻车了（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2124794493774004320",
+        "created_at": "2026-11-24T03:30:01.000Z",
+        "display_text_range": [
+          24,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T04:30:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125069401062093109"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1675529366334480386",
+              "start": 0,
+              "username": "bigfufu1145"
+            },
+            {
+              "end": 23,
+              "id": "1325260195769933824",
+              "start": 13,
+              "username": "PlaHarRit"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125069401062093109",
+        "in_reply_to_user_id": "1675529366334480386",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125068966586626204",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bigfufu1145 @PlaHarRit 测了下气密性感觉翻车了（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1675529366334480386",
+        "conversation_id": "2124794493774004320",
+        "created_at": "2026-11-24T03:28:18.000Z",
+        "display_text_range": [
+          21,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T04:28:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125068966586626204"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1325260195769933824",
+              "start": 0,
+              "username": "PlaHarRit"
+            },
+            {
+              "end": 20,
+              "id": "1988674513517834244",
+              "start": 11,
+              "username": "mikanmkx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125068966586626204",
+        "in_reply_to_user_id": "1325260195769933824",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125034742856991142",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PlaHarRit @mikanmkx 我只是说怎么辨别是不是原装屏（）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2125069401062093109",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1541,
+          "following_count": 1075,
+          "like_count": 9079,
+          "listed_count": 1,
+          "media_count": 416,
+          "tweet_count": 2180
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-02T15:38:39.000Z",
+        "description": "一只🐀",
+        "id": "1675529366334480386",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125068966586626204",
+        "name": "猫猫鼠不是老鼠！",
+        "pinned_tweet_id": "1908798277325410767",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1675529366334480386/1691495718",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1722996114973233152/Q9PR-gp2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 498,
+          "following_count": 1239,
+          "like_count": 39515,
+          "listed_count": 4,
+          "media_count": 897,
+          "tweet_count": 5945
+        },
+        "url": "",
+        "username": "bigfufu1145",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-08T02:13:59.000Z",
+        "description": "Guten Tag",
+        "id": "1325260195769933824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125041050725282177",
+        "name": "everything",
+        "pinned_tweet_id": "2012746621273166063",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054932195094228992/0E6HOJ46_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 238,
+          "like_count": 32694,
+          "listed_count": 1,
+          "media_count": 186,
+          "tweet_count": 4543
+        },
+        "url": "",
+        "username": "PlaHarRit",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

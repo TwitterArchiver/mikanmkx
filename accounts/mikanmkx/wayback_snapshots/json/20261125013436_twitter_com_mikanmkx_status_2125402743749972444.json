@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2125201766610530647",
+    "created_at": "2026-11-25T01:34:36.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T02:34:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125402743749972444"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1794664666033201152",
+          "start": 0,
+          "username": "Springfyhuo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125402743749972444",
+    "in_reply_to_user_id": "1794664666033201152",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125201766610530647",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Springfyhuo 小孩姐"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125201755038261248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX47vIUXoAAonB6.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2125201766610530647",
+        "created_at": "2026-11-25T01:34:36.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T02:34:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125402743749972444"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1794664666033201152",
+              "start": 0,
+              "username": "Springfyhuo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125402743749972444",
+        "in_reply_to_user_id": "1794664666033201152",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125201766610530647",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Springfyhuo 小孩姐"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125201755038261248"
+          ]
+        },
+        "author_id": "1794664666033201152",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125201766610530647",
+        "created_at": "2026-11-24T12:16:00.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T13:16:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125201766610530647"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8CTuMxo58J",
+              "end": 27,
+              "expanded_url": "https://x.com/Springfyhuo/status/2125201766610530647/photo/1",
+              "media_key": "3_2125201755038261248",
+              "start": 4,
+              "url": "https://t.co/8CTuMxo58J"
+            },
+            {
+              "display_url": "x.com/mikanmkx/statu…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/mikanmkx/status/2125104467335156213",
+              "start": 28,
+              "url": "https://t.co/1ahcea4GZR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125201766610530647",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2125201755038261248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1343,
+          "like_count": 8,
+          "quote_count": 5,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125104467335156213",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "✌︎㋡ https://t.co/8CTuMxo58J https://t.co/1ahcea4GZR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2125402743749972444",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1547,
+          "following_count": 1074,
+          "like_count": 9101,
+          "listed_count": 1,
+          "media_count": 418,
+          "tweet_count": 2189
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-26T09:40:34.000Z",
+        "description": "ADHD | ASD(疑似)🫪 | 底层码农🖥️ | 古法编程非遗传人 📜 🪶 | 北漂ing🥹| born in 2004 🎂 | 永不翻车🚗",
+        "id": "1794664666033201152",
+        "is_identity_verified": false,
+        "location": "常量池",
+        "most_recent_tweet_id": "2125202768960876867",
+        "name": "Spring",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1794664666033201152/1788707796",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096548612042002432/IIVGqGZd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 267,
+          "following_count": 737,
+          "like_count": 6633,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 1174
+        },
+        "url": "",
+        "username": "Springfyhuo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

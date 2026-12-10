@@ -1,0 +1,375 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2125599119481946113"
+      ],
+      "media_source_tweet_id": [
+        "2125599159256510812"
+      ]
+    },
+    "author_id": "1988674513517834244",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2125720340454371454",
+    "created_at": "2026-11-25T22:36:37.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T23:36:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125720340454371454"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 25,
+          "start": 13,
+          "tag": "一番好きな動画あげてけ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1798735311322963971",
+          "start": 3,
+          "username": "ms80999"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qxkLn3yqVl",
+          "end": 49,
+          "expanded_url": "https://x.com/ms80999/status/2125599159256510812/video/1",
+          "media_key": "13_2125599119481946113",
+          "start": 26,
+          "url": "https://t.co/qxkLn3yqVl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125720340454371454",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2125599119481946113"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 373
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125599159256510812",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ms80999: #一番好きな動画あげてけ https://t.co/qxkLn3yqVl"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 31733,
+        "height": 720,
+        "media_key": "13_2125599119481946113",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125599119481946113/img/GT8u97IF2vy2rett.jpg",
+        "public_metrics": {
+          "view_count": 12138
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125599119481946113/vid/avc1/390x270/xzkclowm861p07oa.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125599119481946113/vid/avc1/520x360/2xe9CEqFJ7CGFD1a.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125599119481946113/vid/avc1/1040x720/vQtuIFOsK8dTKshi.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125599119481946113/pl/sdTqIzVIizVSpJN-.m3u8?v=cfc"
+          }
+        ],
+        "width": 1040
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125599119481946113"
+          ],
+          "media_source_tweet_id": [
+            "2125599159256510812"
+          ]
+        },
+        "author_id": "1988674513517834244",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125720340454371454",
+        "created_at": "2026-11-25T22:36:37.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T23:36:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125720340454371454"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 25,
+              "start": 13,
+              "tag": "一番好きな動画あげてけ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1798735311322963971",
+              "start": 3,
+              "username": "ms80999"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qxkLn3yqVl",
+              "end": 49,
+              "expanded_url": "https://x.com/ms80999/status/2125599159256510812/video/1",
+              "media_key": "13_2125599119481946113",
+              "start": 26,
+              "url": "https://t.co/qxkLn3yqVl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125720340454371454",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2125599119481946113"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 373
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125599159256510812",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ms80999: #一番好きな動画あげてけ https://t.co/qxkLn3yqVl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125599119481946113"
+          ]
+        },
+        "author_id": "1798735311322963971",
+        "conversation_id": "2125599159256510812",
+        "created_at": "2026-11-25T14:35:05.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T15:35:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125599159256510812"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 12,
+              "start": 0,
+              "tag": "一番好きな動画あげてけ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qxkLn3yqVl",
+              "end": 36,
+              "expanded_url": "https://x.com/ms80999/status/2125599159256510812/video/1",
+              "media_key": "13_2125599119481946113",
+              "start": 13,
+              "url": "https://t.co/qxkLn3yqVl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125599159256510812",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2125599119481946113"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 291,
+          "impression_count": 26164,
+          "like_count": 1748,
+          "quote_count": 8,
+          "reply_count": 5,
+          "retweet_count": 373
+        },
+        "reply_settings": "everyone",
+        "text": "#一番好きな動画あげてけ https://t.co/qxkLn3yqVl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2125720340454371454",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1554,
+          "following_count": 1099,
+          "like_count": 9160,
+          "listed_count": 1,
+          "media_count": 420,
+          "tweet_count": 2196
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-06T15:15:04.000Z",
+        "description": "04🚹￤椎名立希🐼￤三角初華🔼￤要楽奈🐱￤千石ユノ🖤￤汐見蛍🪽￤馬橋心玖🎸￤カラオケ(DXG 175曲)￤女児🦄￤やきう🐉￤\n素晴らしいアイコンの立希ちゃん(@tekatekapanda)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 93,
+                "start": 79,
+                "username": "tekatekapanda"
+              }
+            ]
+          }
+        },
+        "id": "1798735311322963971",
+        "is_identity_verified": false,
+        "location": "リプ返クソ遅です",
+        "most_recent_tweet_id": "2125647183403942109",
+        "name": "みあーそ🐼🌙",
+        "pinned_tweet_id": "2090067460334756032",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1798735311322963971/1749144076",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090068156878635008/1jEyjEQp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2725,
+          "following_count": 2137,
+          "like_count": 72694,
+          "listed_count": 13,
+          "media_count": 2216,
+          "tweet_count": 12853
+        },
+        "url": "",
+        "username": "ms80999",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

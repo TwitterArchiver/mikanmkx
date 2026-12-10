@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2124865399737262544",
+    "created_at": "2026-11-23T13:59:24.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T14:59:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124865399737262544"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2068326497006530560",
+          "start": 3,
+          "username": "emilyzweix"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124865399737262544",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124856937418568024",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @emilyzweix: 我真的感觉自己好失败啊，明明渴望靠近，渴望亲密的友情，但事实是现实里一个亲密好友也没有😭 工作这么多年，别人眼里的我好像有点生冷勿近，但我只是不会说话，性格内向，不会聊天哇。这样的我大概很无趣吧。而且就算有人愿意靠近我，我也因为社恐完全不知道怎么…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2124865399737262544",
+        "created_at": "2026-11-23T13:59:24.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T14:59:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124865399737262544"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2068326497006530560",
+              "start": 3,
+              "username": "emilyzweix"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124865399737262544",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124856937418568024",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @emilyzweix: 我真的感觉自己好失败啊，明明渴望靠近，渴望亲密的友情，但事实是现实里一个亲密好友也没有😭 工作这么多年，别人眼里的我好像有点生冷勿近，但我只是不会说话，性格内向，不会聊天哇。这样的我大概很无趣吧。而且就算有人愿意靠近我，我也因为社恐完全不知道怎么…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068326497006530560",
+        "conversation_id": "2124856937418568024",
+        "created_at": "2026-11-23T13:25:46.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T14:25:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124856937418568024"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124856937418568024",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我真的感觉自己好失败啊，明明渴望靠近，渴望亲密的友情，但事实是现实里一个亲密好友也没有😭 工作这么多年，别人眼里的我好像有点生冷勿近，但我只是不会说话，性格内向，不会聊天哇。这样的我大概很无趣吧。而且就算有人愿意靠近我，我也因为社恐完全不知道怎么接话，最后沉默离场\n我好像长了一个蛋壳，这个蛋壳一戳即破，但我一边向往外面的世界，一边却不敢离开保护我的蛋壳"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 147,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我真的感觉自己好失败啊，明明渴望靠近，渴望亲密的友情，但事实是现实里一个亲密好友也没有😭 工作这么多年，别人眼里的我好像有点生冷勿近，但我只是不会说话，性格内向，不会聊天哇。这样的我大概很无趣吧。而且就算有人愿意靠近我，我也因为社恐完全不知道怎么接话，最后沉默离场"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2124865399737262544",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1532,
+          "following_count": 1074,
+          "like_count": 9071,
+          "listed_count": 1,
+          "media_count": 416,
+          "tweet_count": 2173
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-20T13:37:08.000Z",
+        "description": "奔四大龄MTF | 家有可爱小公主一枚 |HRT Ing  | 欢迎同类扩列  互fo请私哦~ | 程序员",
+        "id": "2068326497006530560",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2124859040786493809",
+        "name": "Emily🏳️‍⚧️",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109930414320254977/jmmMZQWC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3110,
+          "following_count": 521,
+          "like_count": 1953,
+          "listed_count": 8,
+          "media_count": 112,
+          "tweet_count": 1920
+        },
+        "url": "",
+        "username": "emilyzweix",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

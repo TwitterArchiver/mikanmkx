@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2119448390564229342",
+    "created_at": "2026-11-08T15:14:08.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T16:14:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119448390564229342"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/bai_and_zybc/s…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/bai_and_zybc/status/2119437155080777933",
+          "start": 14,
+          "url": "https://t.co/XKHdKfIUlE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119448390564229342",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119437155080777933",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "友跨顺男不会都是egg吧（ https://t.co/XKHdKfIUlE"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2119448390564229342",
+        "created_at": "2026-11-08T15:14:08.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T16:14:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119448390564229342"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bai_and_zybc/s…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/bai_and_zybc/status/2119437155080777933",
+              "start": 14,
+              "url": "https://t.co/XKHdKfIUlE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119448390564229342",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119437155080777933",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "友跨顺男不会都是egg吧（ https://t.co/XKHdKfIUlE"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1822213745176932352",
+        "conversation_id": "2119437155080777933",
+        "created_at": "2026-11-08T14:29:29.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T15:29:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119437155080777933"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119437155080777933",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 353,
+          "like_count": 20,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我到底要不要hrt呢？\n之前试过了两板感觉变化不多但是很影响我的情绪...具体怎么样我就不多说了\n现在小证搞定了，家长也同意了...但是感觉我的精神状态不适合hrt...\n征求一下意见吧，友跨顺到底要不要hrt变成xyn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2119448390564229342",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1484,
+          "following_count": 1061,
+          "like_count": 8675,
+          "listed_count": 1,
+          "media_count": 389,
+          "tweet_count": 2071
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-10T10:09:55.000Z",
+        "description": "/神的出厂日期0708\n/175/不告诉你~\n/MTF🍥喵：小证含糖，ISFP，精分&双相\n/喜欢听歌，骑山地车，打羽毛球，偶尔玩玩蝴蝶刀...游戏全精通...\n/欢迎同类互fo喵~~\n/家长党&天赋党\n/前辈@DXM8964LXM\n/对象@ye_and_yae",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 116,
+                "start": 105,
+                "username": "DXM8964LXM"
+              },
+              {
+                "end": 131,
+                "start": 120,
+                "username": "ye_and_yae"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ssjw20161010",
+                "end": 23,
+                "expanded_url": "https://t.me/ssjw20161010",
+                "start": 0,
+                "url": "https://t.co/LaP8IKXddF"
+              }
+            ]
+          }
+        },
+        "id": "1822213745176932352",
+        "is_identity_verified": false,
+        "location": "广东or河北",
+        "most_recent_tweet_id": "2119440986103558530",
+        "name": "樟羽木白_zybc🍥",
+        "pinned_tweet_id": "2098851790779527672",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1822213745176932352/1792595584",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093775656475582464/RRUQJBuL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1152,
+          "following_count": 601,
+          "like_count": 8958,
+          "listed_count": 1,
+          "media_count": 218,
+          "tweet_count": 1001
+        },
+        "url": "https://t.co/LaP8IKXddF",
+        "username": "bai_and_zybc",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

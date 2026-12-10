@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2126294406311645551",
+    "created_at": "2026-11-27T12:37:45.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T13:37:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126294406311645551"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mikanmkx/statu…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/mikanmkx/status/2126264389947011520",
+          "start": 28,
+          "url": "https://t.co/Zx9ahstwHJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126294406311645551",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126264389947011520",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "还有为什么北三切喉结要这么多啊，411比这便宜多了（？ https://t.co/Zx9ahstwHJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 227,
+        "media_key": "3_2126264385824010240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYICMYeasAATKlu.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2126294406311645551",
+        "created_at": "2026-11-27T12:37:45.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T13:37:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126294406311645551"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mikanmkx/statu…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/mikanmkx/status/2126264389947011520",
+              "start": 28,
+              "url": "https://t.co/Zx9ahstwHJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126294406311645551",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126264389947011520",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "还有为什么北三切喉结要这么多啊，411比这便宜多了（？ https://t.co/Zx9ahstwHJ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126264385824010240"
+          ]
+        },
+        "author_id": "1988674513517834244",
+        "conversation_id": "2126264389947011520",
+        "created_at": "2026-11-27T10:38:29.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:38:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126264389947011520"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SxP5N3nqQA",
+              "end": 59,
+              "expanded_url": "https://x.com/mikanmkx/status/2126264389947011520/photo/1",
+              "media_key": "3_2126264385824010240",
+              "start": 36,
+              "url": "https://t.co/SxP5N3nqQA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126264389947011520",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126264385824010240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 351,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "提供一下北三面部脂肪填充信息（\n还有切喉结1.8w，没问能不能一起做（ https://t.co/SxP5N3nqQA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2126294406311645551",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1570,
+          "following_count": 1100,
+          "like_count": 9232,
+          "listed_count": 1,
+          "media_count": 427,
+          "tweet_count": 2224
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

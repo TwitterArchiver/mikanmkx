@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2129112371348341245",
+    "created_at": "2026-12-05T11:57:56.000Z",
+    "display_text_range": [
+      12,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T12:57:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129183486104010852"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1239849755938865153",
+          "start": 0,
+          "username": "ArezyAlpha"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129183486104010852",
+    "in_reply_to_user_id": "1239849755938865153",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129112371348341245",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ArezyAlpha 这不是sd吗（"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1637,
+        "media_key": "3_2129112364675211264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYwgakdboAAmIBx.jpg",
+        "width": 3088
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2129112371348341245",
+        "created_at": "2026-12-05T11:57:56.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T12:57:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129183486104010852"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1239849755938865153",
+              "start": 0,
+              "username": "ArezyAlpha"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129183486104010852",
+        "in_reply_to_user_id": "1239849755938865153",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129112371348341245",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ArezyAlpha 这不是sd吗（"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129112364675211264"
+          ]
+        },
+        "author_id": "1239849755938865153",
+        "conversation_id": "2129112371348341245",
+        "created_at": "2026-12-05T07:15:20.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T08:15:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129112371348341245"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SPOoKNDViW",
+              "end": 103,
+              "expanded_url": "https://x.com/ArezyAlpha/status/2129112371348341245/photo/1",
+              "media_key": "3_2129112364675211264",
+              "start": 80,
+              "url": "https://t.co/SPOoKNDViW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129112371348341245",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129112364675211264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我从来没感觉我的精神力如此枯竭过。像一颗烂白菜一样被人挑来挑去心情实在是不好受。我感觉直到申请季彻底结束我可能写不出什么需要组织语言和论据来输出观点的长文了。\n\n虽然我实在是一个没有理想也没有未来的人，但是我会在推上关注一些未来可期的孩子。看到ta们总能让我想起我以前还认为自己能做到什么的日子…… 我由衷地希望ta们不会变成我这样。好在还有一两个支持我的人。ta们是我走下去的动力…… \n\n最近暴雨过后的天气很好。希望我出门不要再忘记涂防晒霜。即便是在白天，没有太阳的地方也很冷呢……"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 332,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我从来没感觉我的精神力如此枯竭过。像一颗烂白菜一样被人挑来挑去心情实在是不好受。我感觉直到申请季彻底结束我可能写不出什么需要组织语言和论据来输出观点的长文了。 https://t.co/SPOoKNDViW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2129183486104010852",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1621,
+          "following_count": 1092,
+          "like_count": 9543,
+          "listed_count": 1,
+          "media_count": 442,
+          "tweet_count": 2303
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-17T09:44:10.000Z",
+        "description": "She/Her ▪︎ Sis puella magica...! ▪︎ 中文/English/日本語 \n♡ Ask Anything!  https://t.co/aE8LWPbd7x ♡\n\nowned by @jellyfi77885103",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 121,
+                "start": 105,
+                "username": "jellyfi77885103"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/arezyalpha",
+                "end": 92,
+                "expanded_url": "https://ngl.link/arezyalpha",
+                "start": 69,
+                "url": "https://t.co/aE8LWPbd7x"
+              }
+            ]
+          }
+        },
+        "id": "1239849755938865153",
+        "is_identity_verified": false,
+        "location": "England",
+        "most_recent_tweet_id": "2129126335314616677",
+        "name": "Arezy-02",
+        "pinned_tweet_id": "2116549595819917400",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1239849755938865153/1791674100",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116545506000121856/F3-F4oNZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 528,
+          "following_count": 156,
+          "like_count": 9542,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 800
+        },
+        "url": "",
+        "username": "ArezyAlpha",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

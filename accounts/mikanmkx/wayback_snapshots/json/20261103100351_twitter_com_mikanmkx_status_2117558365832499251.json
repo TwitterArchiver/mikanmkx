@@ -1,0 +1,482 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "id": "1341520686771175424",
+          "name": "Uma Musume"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1341520686771175424",
+          "name": "Uma Musume"
+        }
+      }
+    ],
+    "conversation_id": "2117558365832499251",
+    "created_at": "2026-11-03T10:03:51.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T10:59:35.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117557291667083393",
+      "2117558365832499251"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/USA_Taiki/stat…",
+          "end": 62,
+          "expanded_url": "https://twitter.com/USA_Taiki/status/2117444883011285080",
+          "start": 39,
+          "url": "https://t.co/cemBQ0IZPU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117558365832499251",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117444883011285080",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "日本人怎么这么喜欢打小报告，就是因为这样的心态所以日本的网络安全才是依托答辩 https://t.co/cemBQ0IZPU"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1341520686771175424",
+              "name": "Uma Musume"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1341520686771175424",
+              "name": "Uma Musume"
+            }
+          }
+        ],
+        "conversation_id": "2117557291667083393",
+        "created_at": "2026-11-03T09:59:35.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T10:59:35.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117557291667083393",
+          "2117558365832499251"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/USA_Taiki/stat…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/USA_Taiki/status/2117444883011285080",
+              "start": 14,
+              "url": "https://t.co/cemBQ0IZPU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117557291667083393",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117444883011285080",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "日本人怎么这么喜欢打小报告 https://t.co/cemBQ0IZPU"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1341520686771175424",
+              "name": "Uma Musume"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1341520686771175424",
+              "name": "Uma Musume"
+            }
+          }
+        ],
+        "conversation_id": "2117558365832499251",
+        "created_at": "2026-11-03T10:03:51.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T10:59:35.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117557291667083393",
+          "2117558365832499251"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/USA_Taiki/stat…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/USA_Taiki/status/2117444883011285080",
+              "start": 39,
+              "url": "https://t.co/cemBQ0IZPU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117558365832499251",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117444883011285080",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "日本人怎么这么喜欢打小报告，就是因为这样的心态所以日本的网络安全才是依托答辩 https://t.co/cemBQ0IZPU"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1693993264221925377",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1341520686771175424",
+              "name": "Uma Musume"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1341520686771175424",
+              "name": "Uma Musume"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897662399922176",
+              "name": "Simulation games"
+            }
+          }
+        ],
+        "conversation_id": "2117444883011285080",
+        "created_at": "2026-11-03T02:32:54.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T03:32:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117444883011285080"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AlmondEyeEX/st…",
+              "end": 165,
+              "expanded_url": "https://twitter.com/AlmondEyeEX/status/2117256335301448124",
+              "start": 142,
+              "url": "https://t.co/xBjJ4sSFLe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117444883011285080",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 130,
+          "impression_count": 56924,
+          "like_count": 275,
+          "quote_count": 5,
+          "reply_count": 10,
+          "retweet_count": 54
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117256335301448124",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "リバースエンジニアリングをしたうえで（Out）、ウマ娘のゲーム構造自体を疑似的に再現している（Out）から、ゲームのコピーに近づいてしまっている。レースだけにウマ娘の魅力があるわけではないですが、運営が許すわけないレベルのNGな気が。\n\nまず、数式は開示されてないリバエン情報です🤖 https://t.co/xBjJ4sSFLe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2117558365832499251",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1474,
+          "following_count": 1068,
+          "like_count": 8543,
+          "listed_count": 1,
+          "media_count": 386,
+          "tweet_count": 2049
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-22T14:27:57.000Z",
+        "description": "主にウマ娘ガチ勢の方に限定してフォロー／フォロバ。ID:489178851。技能試験向けツール等を開発中。枠開けは気まぐれ、要望はDMかリプください。ツール最新情報は固定ポスト参照、FB歓迎。\nhttps://t.co/ws83X6EOv0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "oimo3841.github.io/uma-skill-chec…",
+                "end": 120,
+                "expanded_url": "https://oimo3841.github.io/uma-skill-checker/exam",
+                "start": 97,
+                "url": "https://t.co/ws83X6EOv0"
+              }
+            ]
+          }
+        },
+        "id": "1693993264221925377",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117557033126035704",
+        "name": "おいも",
+        "pinned_tweet_id": "2109083080132866059",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1693993414000549888/72Mzvk53_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 404,
+          "following_count": 163,
+          "like_count": 7617,
+          "listed_count": 2,
+          "media_count": 2392,
+          "tweet_count": 4249
+        },
+        "url": "",
+        "username": "USA_Taiki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

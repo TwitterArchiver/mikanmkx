@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2125777573120782757",
+    "created_at": "2026-11-26T02:24:03.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T03:24:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125777573120782757"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "44110668",
+          "start": 3,
+          "username": "m4rx__"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125777573120782757",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 426
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125533891809222844",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @m4rx__: Agora entendo por que o Governo Chinês regula as redes, é justamente pra proteger o resto do mundo, to incrédulo com esse tweet"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2125777573120782757",
+        "created_at": "2026-11-26T02:24:03.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T03:24:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125777573120782757"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "44110668",
+              "start": 3,
+              "username": "m4rx__"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125777573120782757",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 426
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125533891809222844",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @m4rx__: Agora entendo por que o Governo Chinês regula as redes, é justamente pra proteger o resto do mundo, to incrédulo com esse tweet"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "44110668",
+        "conversation_id": "2125533891809222844",
+        "created_at": "2026-11-25T10:15:44.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T11:15:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125533891809222844"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rming_luckin/s…",
+              "end": 151,
+              "expanded_url": "https://twitter.com/rming_luckin/status/2124888201189851574",
+              "start": 128,
+              "url": "https://t.co/4fbL6h3kIz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125533891809222844",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 674,
+          "impression_count": 298832,
+          "like_count": 8511,
+          "quote_count": 11,
+          "reply_count": 98,
+          "retweet_count": 426
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124888201189851574",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Agora entendo por que o Governo Chinês regula as redes, é justamente pra proteger o resto do mundo, to incrédulo com esse tweet https://t.co/4fbL6h3kIz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2125777573120782757",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1554,
+          "following_count": 1099,
+          "like_count": 9173,
+          "listed_count": 1,
+          "media_count": 421,
+          "tweet_count": 2201
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-06-02T12:43:13.000Z",
+        "description": "https://t.co/2EDwEDLTNL 🔞",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "privacy.com.br/@Marx_28",
+                "end": 23,
+                "expanded_url": "https://privacy.com.br/@Marx_28",
+                "start": 0,
+                "url": "https://t.co/2EDwEDLTNL"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/marx__28?igshi…",
+                "end": 23,
+                "expanded_url": "https://instagram.com/marx__28?igshid=YmMyMTA2M2Y=",
+                "start": 0,
+                "url": "https://t.co/0zzg8nHKNC"
+              }
+            ]
+          }
+        },
+        "id": "44110668",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125756525633552863",
+        "name": "Marx ™",
+        "pinned_tweet_id": "2097829294537843161",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123513425787592704/cwcXKjZn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 110607,
+          "following_count": 1515,
+          "like_count": 159122,
+          "listed_count": 82,
+          "media_count": 3273,
+          "tweet_count": 52934
+        },
+        "url": "https://t.co/0zzg8nHKNC",
+        "username": "m4rx__",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

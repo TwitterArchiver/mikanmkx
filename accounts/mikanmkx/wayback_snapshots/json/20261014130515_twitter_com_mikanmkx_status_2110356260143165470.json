@@ -1,0 +1,383 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110315909542023168",
+        "3_2110315909554614272",
+        "3_2110315909533593601"
+      ],
+      "media_source_tweet_id": [
+        "2110315921126629382",
+        "2110315921126629382",
+        "2110315921126629382"
+      ]
+    },
+    "author_id": "1988674513517834244",
+    "conversation_id": "2110356260143165470",
+    "created_at": "2026-10-14T13:05:15.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T14:05:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110356260143165470"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1907031442103943168",
+          "start": 3,
+          "username": "hoshinemu123"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/CgPdImIhU3",
+          "end": 48,
+          "expanded_url": "https://x.com/hoshinemu123/status/2110315921126629382/photo/1",
+          "media_key": "3_2110315909542023168",
+          "start": 25,
+          "url": "https://t.co/CgPdImIhU3"
+        },
+        {
+          "display_url": "pic.x.com/CgPdImIhU3",
+          "end": 48,
+          "expanded_url": "https://x.com/hoshinemu123/status/2110315921126629382/photo/1",
+          "media_key": "3_2110315909554614272",
+          "start": 25,
+          "url": "https://t.co/CgPdImIhU3"
+        },
+        {
+          "display_url": "pic.x.com/CgPdImIhU3",
+          "end": 48,
+          "expanded_url": "https://x.com/hoshinemu123/status/2110315921126629382/photo/1",
+          "media_key": "3_2110315909533593601",
+          "start": 25,
+          "url": "https://t.co/CgPdImIhU3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110356260143165470",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110315909542023168"
+      },
+      {
+        "media_key": "3_2110315909554614272"
+      },
+      {
+        "media_key": "3_2110315909533593601"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110315921126629382",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hoshinemu123: 公司不想赔偿 https://t.co/CgPdImIhU3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2110315909542023168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUlZI4gbkAAQzhH.jpg",
+        "width": 302
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2110315909554614272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUlZI4jbsAAQBea.jpg",
+        "width": 514
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2110315909533593601",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUlZI4ea8AEMqe5.jpg",
+        "width": 928
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110315909542023168",
+            "3_2110315909554614272",
+            "3_2110315909533593601"
+          ],
+          "media_source_tweet_id": [
+            "2110315921126629382",
+            "2110315921126629382",
+            "2110315921126629382"
+          ]
+        },
+        "author_id": "1988674513517834244",
+        "conversation_id": "2110356260143165470",
+        "created_at": "2026-10-14T13:05:15.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T14:05:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110356260143165470"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1907031442103943168",
+              "start": 3,
+              "username": "hoshinemu123"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CgPdImIhU3",
+              "end": 48,
+              "expanded_url": "https://x.com/hoshinemu123/status/2110315921126629382/photo/1",
+              "media_key": "3_2110315909542023168",
+              "start": 25,
+              "url": "https://t.co/CgPdImIhU3"
+            },
+            {
+              "display_url": "pic.x.com/CgPdImIhU3",
+              "end": 48,
+              "expanded_url": "https://x.com/hoshinemu123/status/2110315921126629382/photo/1",
+              "media_key": "3_2110315909554614272",
+              "start": 25,
+              "url": "https://t.co/CgPdImIhU3"
+            },
+            {
+              "display_url": "pic.x.com/CgPdImIhU3",
+              "end": 48,
+              "expanded_url": "https://x.com/hoshinemu123/status/2110315921126629382/photo/1",
+              "media_key": "3_2110315909533593601",
+              "start": 25,
+              "url": "https://t.co/CgPdImIhU3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110356260143165470",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110315909542023168"
+          },
+          {
+            "media_key": "3_2110315909554614272"
+          },
+          {
+            "media_key": "3_2110315909533593601"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110315921126629382",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hoshinemu123: 公司不想赔偿 https://t.co/CgPdImIhU3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110315909542023168",
+            "3_2110315909554614272",
+            "3_2110315909533593601"
+          ]
+        },
+        "author_id": "1907031442103943168",
+        "conversation_id": "2110315921126629382",
+        "created_at": "2026-10-14T10:24:58.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T11:24:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110315921126629382"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CgPdImIhU3",
+              "end": 30,
+              "expanded_url": "https://x.com/hoshinemu123/status/2110315921126629382/photo/1",
+              "media_key": "3_2110315909542023168",
+              "start": 7,
+              "url": "https://t.co/CgPdImIhU3"
+            },
+            {
+              "display_url": "pic.x.com/CgPdImIhU3",
+              "end": 30,
+              "expanded_url": "https://x.com/hoshinemu123/status/2110315921126629382/photo/1",
+              "media_key": "3_2110315909554614272",
+              "start": 7,
+              "url": "https://t.co/CgPdImIhU3"
+            },
+            {
+              "display_url": "pic.x.com/CgPdImIhU3",
+              "end": 30,
+              "expanded_url": "https://x.com/hoshinemu123/status/2110315921126629382/photo/1",
+              "media_key": "3_2110315909533593601",
+              "start": 7,
+              "url": "https://t.co/CgPdImIhU3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110315921126629382",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110315909542023168"
+          },
+          {
+            "media_key": "3_2110315909554614272"
+          },
+          {
+            "media_key": "3_2110315909533593601"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1658,
+          "like_count": 58,
+          "quote_count": 2,
+          "reply_count": 27,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "公司不想赔偿 https://t.co/CgPdImIhU3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2110356260143165470",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1407,
+          "following_count": 1050,
+          "like_count": 8109,
+          "listed_count": 2,
+          "media_count": 368,
+          "tweet_count": 1954
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-01T11:25:12.000Z",
+        "description": "梦想是成为女侠客。\n“我曾淋我来时雪，亦将长歌去时晖……”\n星眠的生活号，不定期推音乐＆美术作品。可以问我虚拟歌姬与音乐制作相关的事情，这方面我了解的比较多。古风狂热爱好者，音乐策划&末流词作，汉服袍子。隐居宣州，长三角随机出没。没更新推文是因为我现实里活得很好。\n头像画师：飞鸟壹号机；主页头图：Z6",
+        "id": "1907031442103943168",
+        "is_identity_verified": false,
+        "location": "修仙界",
+        "most_recent_tweet_id": "2110351398059831565",
+        "name": "星眠子",
+        "pinned_tweet_id": "2103698817036243164",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1907031442103943168/1744992762",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907031660929118208/sNlrsVC3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5599,
+          "following_count": 3377,
+          "like_count": 5158,
+          "listed_count": 9,
+          "media_count": 1109,
+          "tweet_count": 12095
+        },
+        "url": "",
+        "username": "hoshinemu123",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

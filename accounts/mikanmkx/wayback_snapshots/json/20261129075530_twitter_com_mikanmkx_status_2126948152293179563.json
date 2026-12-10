@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2126634445503651863",
+    "created_at": "2026-11-29T07:55:30.000Z",
+    "display_text_range": [
+      13,
+      190
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T08:55:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126948152293179563"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "184151791",
+          "start": 0,
+          "username": "kuma_zr9000"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126948152293179563",
+    "in_reply_to_user_id": "184151791",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126634445503651863",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kuma_zr9000 Because it's dangerous. Good luck driving 50 when everyone else is doing 80 or more. I've seen many people drive 120 on tohoku expressway when the speed limit is 50 due to rain."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2126634445503651863",
+        "created_at": "2026-11-29T07:55:30.000Z",
+        "display_text_range": [
+          13,
+          190
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T08:55:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126948152293179563"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "184151791",
+              "start": 0,
+              "username": "kuma_zr9000"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126948152293179563",
+        "in_reply_to_user_id": "184151791",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126634445503651863",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kuma_zr9000 Because it's dangerous. Good luck driving 50 when everyone else is doing 80 or more. I've seen many people drive 120 on tohoku expressway when the speed limit is 50 due to rain."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "184151791",
+        "conversation_id": "2126634445503651863",
+        "created_at": "2026-11-28T11:08:57.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T12:08:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126634445503651863"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126634445503651863",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 239588,
+          "like_count": 360,
+          "quote_count": 23,
+          "reply_count": 36,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "高速道路使う度に思う\n\n100km/hのところで80〜90km/hくらいで走ってる人達って…\n\n80km/hのところで80〜90km/hくらいで走ってる人達って…\n\n50km/hのところを80〜90km/hくらいで走ってる人達って…\n\n何考えてるんだろう"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2126948152293179563",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1580,
+          "following_count": 1100,
+          "like_count": 9296,
+          "listed_count": 1,
+          "media_count": 429,
+          "tweet_count": 2237
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-08-28T20:45:19.000Z",
+        "description": "傭兵稼業SE/MR&RRはいいぞ！/アセットアロケーション運用で資産形成中/FGO&チェンクロ好き",
+        "id": "184151791",
+        "is_identity_verified": false,
+        "location": "奥羽山脈",
+        "most_recent_tweet_id": "2126948066557370779",
+        "name": "athushi klein",
+        "pinned_tweet_id": "2110134950125338722",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/184151791/1382015313",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1014408695331971073/cu_p-nmX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2070,
+          "following_count": 3051,
+          "like_count": 429239,
+          "listed_count": 46,
+          "media_count": 3683,
+          "tweet_count": 174156
+        },
+        "url": "",
+        "username": "kuma_zr9000",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2127610736973394390",
+    "created_at": "2026-12-01T03:48:23.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T04:48:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127610736973394390"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/47news_officia…",
+          "end": 49,
+          "expanded_url": "https://twitter.com/47news_official/status/2127404037536629170",
+          "start": 26,
+          "url": "https://t.co/Mnc0avnhe3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127610736973394390",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127404037536629170",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "还好我没读语校，听说神人真的多，尤其是地方的语校（ https://t.co/Mnc0avnhe3"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2127610736973394390",
+        "created_at": "2026-12-01T03:48:23.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T04:48:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127610736973394390"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/47news_officia…",
+              "end": 49,
+              "expanded_url": "https://twitter.com/47news_official/status/2127404037536629170",
+              "start": 26,
+              "url": "https://t.co/Mnc0avnhe3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127610736973394390",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127404037536629170",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "还好我没读语校，听说神人真的多，尤其是地方的语校（ https://t.co/Mnc0avnhe3"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1072373414029971456",
+        "conversation_id": "2127404037536629170",
+        "created_at": "2026-11-30T14:07:02.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T15:07:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127404037536629170"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "　東京都中央区のJR馬喰町駅で女性をホームから突き落としたとして殺人未遂容疑で逮捕した中国籍の男について、 ...",
+              "display_url": "47news.jp/15310480.html?…",
+              "end": 43,
+              "expanded_url": "https://www.47news.jp/15310480.html?utm_source=twitter&utm_medium=social&utm_campaign=api",
+              "images": [
+                {
+                  "height": 198,
+                  "url": "https://pbs.twimg.com/news_img/2127404085364277251/15oKfkdz?format=png&name=orig",
+                  "width": 406
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127404085364277251/15oKfkdz?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 20,
+              "status": 200,
+              "title": "【速報】男は「日本語学校の学生」と訂正",
+              "unwound_url": "https://www.47news.jp/15310480.html?utm_source=twitter&utm_medium=social&utm_campaign=api",
+              "url": "https://t.co/IHBHJuiQip"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127404037536629170",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 288,
+          "impression_count": 1251738,
+          "like_count": 1968,
+          "quote_count": 148,
+          "reply_count": 228,
+          "retweet_count": 405
+        },
+        "reply_settings": "everyone",
+        "text": "【速報】男は「日本語学校の学生」と訂正\nhttps://t.co/IHBHJuiQip"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2127610736973394390",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1587,
+          "following_count": 1098,
+          "like_count": 9355,
+          "listed_count": 1,
+          "media_count": 434,
+          "tweet_count": 2256
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-12-11T06:12:00.000Z",
+        "description": "47NEWS(よんななニュース)の公式アカウントです。地域から国際情勢まで、全国52新聞社と共同通信の速報やニュースをお届け。特集47リポーターズ も配信中。 FBは https://t.co/RZqXrfnx2y、ウェブはhttps://t.co/wJkzP2PIbY",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "facebook.com/47news",
+                "end": 107,
+                "expanded_url": "https://facebook.com/47news",
+                "start": 84,
+                "url": "https://t.co/RZqXrfnx2y"
+              },
+              {
+                "display_url": "47news.jp",
+                "end": 135,
+                "expanded_url": "http://47news.jp",
+                "start": 112,
+                "url": "https://t.co/wJkzP2PIbY"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "47news.jp",
+                "end": 23,
+                "expanded_url": "https://www.47news.jp/",
+                "start": 0,
+                "url": "https://t.co/zwPkXHY8bL"
+              }
+            ]
+          }
+        },
+        "id": "1072373414029971456",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127609907176489392",
+        "name": "47NEWS",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1072373414029971456/1633061871",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1072374944007364608/aaL1xS7__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 115010,
+          "following_count": 65,
+          "like_count": 261,
+          "listed_count": 1537,
+          "media_count": 3260,
+          "tweet_count": 552563
+        },
+        "url": "https://t.co/zwPkXHY8bL",
+        "username": "47news_official",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

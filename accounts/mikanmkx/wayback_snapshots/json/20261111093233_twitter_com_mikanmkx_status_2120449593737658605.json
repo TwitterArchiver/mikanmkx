@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2120449567393210368"
+      ]
+    },
+    "author_id": "1988674513517834244",
+    "conversation_id": "2120449593737658605",
+    "created_at": "2026-11-11T09:32:33.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T10:32:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120449593737658605"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/edtsKD9VIX",
+          "end": 28,
+          "expanded_url": "https://x.com/mikanmkx/status/2120449593737658605/video/1",
+          "media_key": "13_2120449567393210368",
+          "start": 5,
+          "url": "https://t.co/edtsKD9VIX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120449593737658605",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2120449567393210368"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "还有取消 https://t.co/edtsKD9VIX"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9793,
+        "height": 1080,
+        "media_key": "13_2120449567393210368",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120449567393210368/img/1QLtqZNJZi4Pz520.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120449567393210368/vid/avc1/1280x720/dkEACLH0C2n1Cc_9.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120449567393210368/pl/gXYB2a1Wn6Jcdwud.m3u8"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120449567393210368/vid/avc1/640x360/xcb_o9nMw9dd7FeN.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120449567393210368/vid/avc1/480x270/fqmtfuTxOsEdPBJR.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120449567393210368/vid/avc1/1920x1080/VZKrQtsKZ8EtsQMk.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120449567393210368"
+          ]
+        },
+        "author_id": "1988674513517834244",
+        "conversation_id": "2120449593737658605",
+        "created_at": "2026-11-11T09:32:33.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T10:32:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120449593737658605"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/edtsKD9VIX",
+              "end": 28,
+              "expanded_url": "https://x.com/mikanmkx/status/2120449593737658605/video/1",
+              "media_key": "13_2120449567393210368",
+              "start": 5,
+              "url": "https://t.co/edtsKD9VIX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120449593737658605",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2120449567393210368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "还有取消 https://t.co/edtsKD9VIX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2120449593737658605",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1496,
+          "following_count": 1061,
+          "like_count": 8731,
+          "listed_count": 1,
+          "media_count": 393,
+          "tweet_count": 2087
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

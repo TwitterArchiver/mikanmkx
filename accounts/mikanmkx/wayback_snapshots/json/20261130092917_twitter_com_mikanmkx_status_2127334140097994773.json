@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127334136759377921"
+      ]
+    },
+    "author_id": "1988674513517834244",
+    "conversation_id": "2127334140097994773",
+    "created_at": "2026-11-30T09:29:17.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T10:29:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127334140097994773"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/UY3OPF1WzV",
+          "end": 70,
+          "expanded_url": "https://x.com/mikanmkx/status/2127334140097994773/photo/1",
+          "media_key": "3_2127334136759377921",
+          "start": 47,
+          "url": "https://t.co/UY3OPF1WzV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127334140097994773",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2127334136759377921"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我服了真的土区apple id给我封了而且找不到申诉入口，我的ai ultra 5x啊😭😭😭 https://t.co/UY3OPF1WzV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 336,
+        "media_key": "3_2127334136759377921",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYXPIFQa4AEDs49.jpg",
+        "width": 638
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127334136759377921"
+          ]
+        },
+        "author_id": "1988674513517834244",
+        "conversation_id": "2127334140097994773",
+        "created_at": "2026-11-30T09:29:17.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T10:29:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127334140097994773"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UY3OPF1WzV",
+              "end": 70,
+              "expanded_url": "https://x.com/mikanmkx/status/2127334140097994773/photo/1",
+              "media_key": "3_2127334136759377921",
+              "start": 47,
+              "url": "https://t.co/UY3OPF1WzV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127334140097994773",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127334136759377921"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我服了真的土区apple id给我封了而且找不到申诉入口，我的ai ultra 5x啊😭😭😭 https://t.co/UY3OPF1WzV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2127334140097994773",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1585,
+          "following_count": 1099,
+          "like_count": 9331,
+          "listed_count": 1,
+          "media_count": 432,
+          "tweet_count": 2247
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

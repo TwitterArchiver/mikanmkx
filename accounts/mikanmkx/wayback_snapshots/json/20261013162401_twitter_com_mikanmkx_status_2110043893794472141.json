@@ -1,0 +1,362 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1988674513517834244",
+    "conversation_id": "2110043893794472141",
+    "created_at": "2026-10-13T16:24:01.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T17:23:28.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110043756401672464",
+      "2110043893794472141"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/nobita_3D/stat…",
+          "end": 54,
+          "expanded_url": "https://twitter.com/nobita_3D/status/2110012476956049730",
+          "start": 31,
+          "url": "https://t.co/NnZKp6gzaU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110043893794472141",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110012476956049730",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "那些要求全角数字字母还不自带转换的网站是最弱智的，真的是糟粕 https://t.co/NnZKp6gzaU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2110012471448858624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUhFKdhacAAd73f.jpg",
+        "width": 1000
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2110012471474089985",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUhFKdnbcAEE4py.jpg",
+        "width": 1207
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2110043756401672464",
+        "created_at": "2026-10-13T16:23:28.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T17:23:28.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110043756401672464",
+          "2110043893794472141"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nobita_3D/stat…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/nobita_3D/status/2110012476956049730",
+              "start": 25,
+              "url": "https://t.co/NnZKp6gzaU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110043756401672464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110012476956049730",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "那些要求全角数字字母还不自带转换的网站是最弱智的 https://t.co/NnZKp6gzaU"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1988674513517834244",
+        "conversation_id": "2110043893794472141",
+        "created_at": "2026-10-13T16:24:01.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T17:23:28.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110043756401672464",
+          "2110043893794472141"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nobita_3D/stat…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/nobita_3D/status/2110012476956049730",
+              "start": 31,
+              "url": "https://t.co/NnZKp6gzaU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110043893794472141",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110012476956049730",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "那些要求全角数字字母还不自带转换的网站是最弱智的，真的是糟粕 https://t.co/NnZKp6gzaU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110012471448858624",
+            "3_2110012471474089985"
+          ]
+        },
+        "author_id": "1980120831415234560",
+        "conversation_id": "2110012476956049730",
+        "created_at": "2026-10-13T14:19:11.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T15:19:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110012476956049730"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EJOVcx517q",
+              "end": 122,
+              "expanded_url": "https://x.com/nobita_3D/status/2110012476956049730/photo/1",
+              "media_key": "3_2110012471448858624",
+              "start": 99,
+              "url": "https://t.co/EJOVcx517q"
+            },
+            {
+              "display_url": "pic.x.com/EJOVcx517q",
+              "end": 122,
+              "expanded_url": "https://x.com/nobita_3D/status/2110012476956049730/photo/1",
+              "media_key": "3_2110012471474089985",
+              "start": 99,
+              "url": "https://t.co/EJOVcx517q"
+            },
+            {
+              "display_url": "x.com/qiangniu999/st…",
+              "end": 146,
+              "expanded_url": "https://twitter.com/qiangniu999/status/2109825692624200045",
+              "start": 123,
+              "url": "https://t.co/JeZcRGPLZs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110012476956049730",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110012471448858624"
+          },
+          {
+            "media_key": "3_2110012471474089985"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "日本的IT表面上看起来是前端难用，其实前端只是暴露给用户的一个界面。很多UIUX其实是因为日企后端的数据结构、接口设计，以及不同系统之间的数据兼容性的问题。\n\n我觉得收货地址和邮编是个很好的例子。\n\n附图是淘宝收货地址的截图，从前端开发的角度看，这没什么技术含量。定位可以调用系统的位置信息，地址搜索可以利用高德地图的API，选择之后，可以通过Geocoding或者Reverse Geocoding获取位置信息。\n\n但在这里，系统可以把用户输入的地址拆分成不同的数据对象，不必从头到尾都把地址当作一串字符串处理。\n\n比如一个用户填写「湖北省武汉市江岸区台北街道OO路OO小区XXX室」，对服务器后端而言，这里面至少包含行政区划、道路或建筑物、楼栋、房间，以及可能关联的地理坐标。\n\n这些信息可以在数据库中分开储存，比如行政区划可以关联稳定的区域编码，建筑物可以关联POI ID等等。\n\n但如果地址只以自由字符串的形式保存，那后端系统在做地址判断的时侯，就可能必须要重新解析字符串。\n\n而如果数据在录入阶段已经完成了必要的结构化处理，下游系统就可以直接用这些数据。\n\n物流系统不需要依赖完整地址字符串判断行政区，也更容易处理不同写法指向同一地点的问题。\n\n这里涉及一个数据库设计的基本原则：人类阅读所需要的显示文本，不应该成为机器识别对象的唯一依据。\n\n而日本的地址数据，就存在这方面的问题。\n\n日本的地址体系首先在行政上就极其臃肿复杂。再加上旧字体、全角半角、异体字等等，同一个地址可能存在多种写法。\n\n这就涉及Normalization和Entity Resolution。由于日本常年没有统一维护一套master data，导致不同机构分别各自维护地址数据，因此导致了大量同一地址不同写法以及数据难以关联。\n\n这说明日本的统一地址数据很可能还在建设中。\n\n日本还有个问题就是Data Interoperability。\n\n对于已有大量历史数据的系统来说，前端改造可能只需要加几个组件，但数据结构的改造要涉及历史数据迁移、接口兼容等等。\n\n而且新旧系统还必须在一段时间内并行运行等等问题，这对不愿改变、没有人愿意担责任的日企来说是非常难以接受的。\n\n日本的IT系统的最大问题就是总是喜欢把其实可以用很小成本实现的结构化、标准化和可引用的重复信息，留给用户不断重复填写和确认。\n\n在已有成熟地图 API、邮编数据库和地址标准化工具的情况下，为什么部分业务流程仍然需要用户承担大量本可由系统处理的工作？\n\n我觉得这是日本的UX最差的地方，一个IT系统应该要把现实世界的信息转化成可靠、可自己复用、可自行交换的数据，并且尽量避免让用户反复完成机器本该完成的工作。\n\n而日本的前端暴露出来的全都是这样的问题，根源就是日企的后端数据严重落后。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 6010,
+          "like_count": 49,
+          "quote_count": 5,
+          "reply_count": 8,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109825692624200045",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "日本的IT表面上看起来是前端难用，其实前端只是暴露给用户的一个界面。很多UIUX其实是因为日企后端的数据结构、接口设计，以及不同系统之间的数据兼容性的问题。\n\n我觉得收货地址和邮编是个很好的例子。 https://t.co/EJOVcx517q https://t.co/JeZcRGPLZs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-12T18:25:36.000Z",
+        "description": "MtF🍥🏳‍⚧ | ZH/EN/JA | HRT 20260401 | nsyc | Aqours🍊 | Poppin'Party✨ | MyGO!!!!!🐧 | Aviation✈ | (Astro)Photography🌌📷 | PhD Student | LLM/Multimodal | 同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "asterismlabs.io",
+                "end": 23,
+                "expanded_url": "http://asterismlabs.io",
+                "start": 0,
+                "url": "https://t.co/3eHNiPcr0m"
+              }
+            ]
+          }
+        },
+        "id": "1988674513517834244",
+        "is_identity_verified": true,
+        "location": "WUH | SAN | LAX | SDJ",
+        "most_recent_tweet_id": "2110043893794472141",
+        "name": "みかんミックス🍥",
+        "pinned_tweet_id": "2109649386108317926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1988674513517834244/1784134304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061459126849552385/AgwLvcsw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1404,
+          "following_count": 1034,
+          "like_count": 8089,
+          "listed_count": 2,
+          "media_count": 368,
+          "tweet_count": 1952
+        },
+        "url": "https://t.co/3eHNiPcr0m",
+        "username": "mikanmkx",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-20T03:56:21.000Z",
+        "description": "自我成分：倭奴殖畜精日支黑 | 馋李田田身子、想骗炮的下头男 | 低学历外包派遣滞日支 | 住日本廉价出租屋打飞机的小粉红 | 银行存款不到20万 | 只会写MATLAB的社会底层 | 滞日3D下水道蛆&臭老鼠\n3d community： https://t.co/24J94k1m8i",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "discord.gg/dp3dpJWv7T",
+                "end": 143,
+                "expanded_url": "https://discord.gg/dp3dpJWv7T",
+                "start": 120,
+                "url": "https://t.co/24J94k1m8i"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nobitaorz.org",
+                "end": 23,
+                "expanded_url": "https://www.nobitaorz.org",
+                "start": 0,
+                "url": "https://t.co/sLpvbFrzgO"
+              }
+            ]
+          }
+        },
+        "id": "1980120831415234560",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2110035243331887502",
+        "name": "のび太",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1980120831415234560/1762005893",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073279092909293568/GD_FsBZN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7945,
+          "following_count": 683,
+          "like_count": 10061,
+          "listed_count": 29,
+          "media_count": 521,
+          "tweet_count": 3178
+        },
+        "url": "https://t.co/sLpvbFrzgO",
+        "username": "nobita_3D",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
